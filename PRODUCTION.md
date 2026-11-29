@@ -29,6 +29,9 @@ something "until production", and ticks it off with the commit or issue that did
 
 ## Identity and sign-in
 - [ ] **Real identity providers** replace the Keycloak emulation, which is test only (Jody, 2026-11-01).
+- [ ] **No test sign-in buttons on a production sign-in page.** seatrials' public page lists "Test Google", "Test
+      Microsoft" and "Test Apple" (the test IdP's realms) beside the real providers; a production fleet lists only real
+      providers, and the test IdP's realms reach only a test deployment (Jody's sign-in, 2026-11-28).
 - [ ] **A login-continuity gate around every deploy:** same XID, links and memberships before and after, and sessions
       survive. "Logins must never break" (Jody, 2026-11-01).
 - [ ] **The tenant-routing fix** shipped on every line: kernel stamps a `tid` claim; generated code reads only it
