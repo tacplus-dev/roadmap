@@ -1,0 +1,24 @@
+Suggestion: A diskstore roll that fails after its redirect leaves the writer on the temp log, and restore replays an older write over a newer one: tacplus's own failed-snapshot test legs show it in Java and Go, and no issue holds it
+Type: Correctness
+Summary: tacplus's PROPOSALS of 2026-11-29 (from #145, merged tonight as 93d7341) records a data-integrity bug in the generated diskstore, the persistence every service's record plane and redo's log rest on: 'a roll that fails later (writing or promoting the baseline, shipping its segment) still leaves the writer on the temp log in Java and Go. A rotation after it then puts newer writes in the active log, and restore folds the temp log after the active one, so an older write replays over a newer one (DiskStoreTest's and wiring_test.go's failed-snapshot legs show it)'. The fix is named in the same entry: 'Undoing the redirect on every failure path before the commit point'. No issue holds it, and the entry's neighbour says the Go and Rust ServiceManagers ignore grpcconfig.disk_persistence.archive altogether (LANGUAGE_PARITY.md). File the roll bug approved, priority:high, as #145's follow-up (the issue-flow addendum of 2026-11-26), fix it in Java and Go with the existing failed-snapshot legs asserting replay order, check Rust's roll for the same, and cut it into the 2.6 line the services pin
+Why: A service that survived one failed snapshot (a full disk, a GCS error while shipping the segment, a crash mid-roll) silently serves a stale value for a record written after the failure, the moment it restarts: that is data loss with no error, in the layer under every tenant-owned service and under redo, which is the platform's durability story (stratum-per-tenant: 'durability is the redo service'). The reporters are tacplus's own tests, so the reproduction exists; what is missing is the issue, since a run's proposals wait for a person and #145 is closed. It belongs on the 2.6 line too: every service pins 2.6.16 or 2.6.17 and seatrials' first deploy (the top goal) locks releases on it. Also serves Resiliency (recovery after a failed roll is exactly the fault chaos will inject).
+
+## Evidence
+- https://github.com/tacplus-dev/tacplus/blob/main/PROPOSALS.md ('A roll that fails after its redirect leaves appends on the temp log', 2026-11-29, #145: 'A rotation after it then puts newer writes in the active log, and restore folds the temp log after the active one, so an older write replays over a newer one (DiskStoreTest's and wiring_test.go's failed-snapshot legs show it)'; 'Go and Rust ServiceManagers read archive', 2026-11-29: openDiskStoreLogs / open_disk_store_logs ignore grpcconfig.disk_persistence.archive)
+- https://github.com/tacplus-dev/tacplus/issues/145 (closed; merged on main as 93d7341 by the manager, https://gitlab.com/tacplus-dev/looper/-/jobs/18457131812, 2026-11-29; the platform ROADMAP's Next names it: 'diskstore archive: public wiring helper', hub 2026-11-28)
+- https://github.com/tacplus-dev/roadmap/blob/main/decisions/stratum-per-tenant-2026-10-25.md (durability through the redo service; the diskstore is what redo and every record plane append to)
+- https://gitlab.com/tacplus-dev/build/-/jobs/18451361526 (security-gateway of ff4eeef: diskstore@1.0.0 in Cargo.lock, the generated chassis crate every Rust service ships; the Java chassis's diskstore in kernel's, stratum's and eventbus's jars)
+
+## Cost
+A day or two in tacplus: the Java and Go roll's failure paths put the writer back on the active log before the commit point (one helper each), the failed-snapshot legs in DiskStoreTest and wiring_test.go assert the replay order after a rotation, Rust's roll checked for the same; then the 2.6 backport and a patch, so the services' next relock carries it. A second issue, smaller, for the archive setting Go and Rust ignore.
+
+## Touches
+decisions/stratum-per-tenant-2026-10-25.md (durability through redo and the record plane's persistence); decisions/deterministic-builds-2026-10-27.md and docs/VERSIONING.md (a fix ships as a patch of the supported lines); decisions/fleets-and-canary-huddle-2026-10-22.md and the platform ROADMAP's Later (chaos in production: a container killed mid-roll must not reorder writes); the issue-flow addendum of 2026-11-26 (a run's follow-up inherits its parent's approval); items/stratum-transactions.md (ordering guarantees)
+
+## Reuse considered
+The reproduction is already in the tree: DiskStoreTest's and wiring_test.go's failed-snapshot legs show the reorder, so the fix is asserting order in them and undoing the redirect on the failure paths #145's entry names. The roll's commit point exists in both languages; the change is where the redirect is undone, not a new design. cross-test's language-parity checks (LANGUAGE_PARITY.md) are the place to add the archive-setting gap beside it.
+
+## Status
+open
+Rank: 4
+Filed: 2026-11-29 by the roadmap scan (https://gitlab.com/tacplus-dev/looper/-/jobs/18462588836)
