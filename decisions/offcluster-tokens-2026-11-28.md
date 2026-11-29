@@ -37,3 +37,12 @@ holds a long-lived vendor credential. Jody asked for the cluster to issue tokens
   account; mint a 1-hour workload token; the deny list applies.
 - tacplus-dev/looper#283: looper VMs fetch and refresh that token and call the model through llmproxy; the
   static `looper-model-token` is removed. Blocked by the kernel issue.
+
+## Correction (Jody, 2026-11-29)
+
+**Loopers can't use llmproxy.** The model half of this decision ("the model vendor's credential stays inside llmproxy";
+looper VMs call the model through llmproxy) is withdrawn. It came from the hub's recommendation, which carried the
+fleet's model rule over to the loopers, and Jody approved it as part of a batch. The looper VMs keep their own model
+token (`tacplus-ci/looper-model-token`). tacplus-dev/looper#283 and tacplus-dev/fleet-seatrials#89 are closed as not
+planned. tacplus-dev/kernel#80 (kernel accepts a GCE instance identity token for a 1 h workload token) has landed, but
+nothing configures it: no allow-list, no route, no caller.
