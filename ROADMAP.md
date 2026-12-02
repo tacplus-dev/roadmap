@@ -107,6 +107,10 @@ In priority order.
   `(spec.member_port)` and supply its own server certificate. Server TLS and the member token checks are unchanged;
   the gate still refuses every other service without `auto_tls`. Kernel does not construct the class outside the
   gate. For the in-process byte session, tacplus-dev/tacplus#1222 (child of tacplus-dev/kernel#42).
+- **3.0 ships the Java kernel; the Rust kernel replaces it in 3.1** (Jody 2026-12-02, on the hub's recommendation):
+  the Raft work on the member port (tacplus-dev/kernel#42, tacplus-dev/tacplus#1222) is 3.0's, because it closes an
+  unauthenticated port in the kernel that ships. The Rust rewrite (tacplus-dev/kernel#90) runs in parallel, behind
+  the 3.0 set.
 - **Kernel is being rewritten in Rust and Hazelcast is going away** (Jody 2026-12-02; tacplus-dev/kernel#90). Work
   that only tidies the Java kernel's Hazelcast (tacplus-dev/kernel#47) is not ahead of anything.
 
