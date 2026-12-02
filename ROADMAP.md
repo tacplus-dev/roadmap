@@ -88,6 +88,13 @@ In priority order.
 - Project looper: one long-lived parent for the whole org, sole committer, driven by a goal file ([tacplus-dev/looper#373](https://github.com/tacplus-dev/looper/issues/373)). Jody, 2026-12-02 (decisions/project-looper-2026-12-02.md).
 - Project VM for tac.plus: one always-on standard machine with a persistent disk, the hub and the project looper on it ([tacplus-dev/cloud#157](https://github.com/tacplus-dev/cloud/issues/157)). Jody, 2026-12-02 (decisions/project-looper-2026-12-02.md).
 
+- **Approved from Jody's feature list (2026-12-02):** llmproxy live on OpenAI and Google (tacplus-dev/llmproxy#15), an
+  output-schema field on its completion request (tacplus-dev/llmproxy#2), budget lanes out of llmproxy
+  (tacplus-dev/llmproxy#1); the per-tenant accounting store (tacplus-dev/stratum#24); event trace as Jody described it
+  on 2026-11-01, with the fleet CLI (tacplus-dev/tacplus#265).
+- **Not for the first release (3.0), Jody 2026-12-02:** multi-cluster, that is generated S2S clients to another
+  cluster or deployment (tacplus-dev/tacplus#204).
+
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
 - **One agent across tenants, the platform side** (Jody, 2026-11-03, after tacplus.dev is up): an agent principal bound to a user's XID that holds one session per tenant; implicit deliveries in messaging to the sender's and human recipients' agents, tagged with the tenant; mailbox reads gated by the user's tenant session; an XID-owned personal scratch pad in the people tenant's Stratum and per-tenant pads in each tenant's Stratum. Generic tacplus pieces under the producer/consumer split; Scotty's behaviour stays SeaBeam's. Needs a design issue and approval.
