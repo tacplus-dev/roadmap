@@ -1,0 +1,7108 @@
+{
+ "actions": {
+  "by_workflow": {
+   "coop/release": {
+    "failed": 0,
+    "minutes": {
+     "max": 5.8,
+     "n": 1,
+     "p50": 5.8,
+     "p90": 5.8
+    },
+    "runs": 1
+   },
+   "llmproxy/release": {
+    "failed": 1,
+    "minutes": {
+     "max": 92.9,
+     "n": 2,
+     "p50": 7.9,
+     "p90": 92.9
+    },
+    "runs": 2
+   },
+   "looper/image": {
+    "failed": 7,
+    "minutes": {
+     "max": 115.6,
+     "n": 24,
+     "p50": 55.3,
+     "p90": 98.3
+    },
+    "runs": 24
+   },
+   "tacplus/Images": {
+    "failed": 0,
+    "minutes": {
+     "max": 27.6,
+     "n": 12,
+     "p50": 0.2,
+     "p90": 27.6
+    },
+    "runs": 12
+   },
+   "tacplus/Nightly security": {
+    "failed": 1,
+    "minutes": {
+     "max": 10.2,
+     "n": 1,
+     "p50": 10.2,
+     "p90": 10.2
+    },
+    "runs": 1
+   },
+   "tacplus/Release": {
+    "failed": 0,
+    "minutes": {
+     "max": 4.6,
+     "n": 1,
+     "p50": 4.6,
+     "p90": 4.6
+    },
+    "runs": 1
+   }
+  },
+  "runs": [
+   {
+    "conclusion": "success",
+    "head_branch": "v0.2.3",
+    "id": 46693695768,
+    "minutes": 5.8,
+    "repo": "coop",
+    "url": "https://github.com/tacplus-dev/coop/actions/runs/46693695768",
+    "workflow": "release"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "v0.2.6",
+    "id": 46695013455,
+    "minutes": 7.9,
+    "repo": "llmproxy",
+    "url": "https://github.com/tacplus-dev/llmproxy/actions/runs/46695013455",
+    "workflow": "release"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "v0.2.7",
+    "id": 46806363263,
+    "minutes": 92.9,
+    "repo": "llmproxy",
+    "url": "https://github.com/tacplus-dev/llmproxy/actions/runs/46806363263",
+    "workflow": "release"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46627455638,
+    "minutes": 66.8,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46627455638",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46658055990,
+    "minutes": 53.7,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46658055990",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "cancelled",
+    "head_branch": "main",
+    "id": 46658345534,
+    "minutes": 1.6,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46658345534",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46658629728,
+    "minutes": 104.1,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46658629728",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46678446811,
+    "minutes": 49.6,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46678446811",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46679728236,
+    "minutes": 98.3,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46679728236",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46726366278,
+    "minutes": 53.8,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46726366278",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46730409801,
+    "minutes": 86.5,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46730409801",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46748610805,
+    "minutes": 53.1,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46748610805",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46752721549,
+    "minutes": 90.1,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46752721549",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "cancelled",
+    "head_branch": "main",
+    "id": 46762477446,
+    "minutes": 50.7,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46762477446",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46770653159,
+    "minutes": 55.3,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46770653159",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "cancelled",
+    "head_branch": "main",
+    "id": 46773658587,
+    "minutes": 1.7,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46773658587",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "cancelled",
+    "head_branch": "main",
+    "id": 46773917346,
+    "minutes": 1.8,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46773917346",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "cancelled",
+    "head_branch": "main",
+    "id": 46774177655,
+    "minutes": 36.5,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46774177655",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46779530326,
+    "minutes": 57,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46779530326",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46783729999,
+    "minutes": 81.5,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46783729999",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46800483568,
+    "minutes": 60,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46800483568",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46804025336,
+    "minutes": 86.8,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46804025336",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46817716351,
+    "minutes": 36.5,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46817716351",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46817751078,
+    "minutes": 91,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46817751078",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46829385069,
+    "minutes": 59.7,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46829385069",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46829422406,
+    "minutes": 115.6,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46829422406",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "in_progress",
+    "head_branch": "main",
+    "id": 46853584981,
+    "minutes": 0.1,
+    "repo": "looper",
+    "url": "https://github.com/tacplus-dev/looper/actions/runs/46853584981",
+    "workflow": "image"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46803686420,
+    "minutes": 0.1,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46803686420",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46803777786,
+    "minutes": 0.1,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46803777786",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46803809025,
+    "minutes": 0.2,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46803809025",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46810474234,
+    "minutes": 0.1,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46810474234",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46817657301,
+    "minutes": 27.6,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46817657301",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46817692400,
+    "minutes": 27.6,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46817692400",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46821452181,
+    "minutes": 0.1,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46821452181",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46829360093,
+    "minutes": 0.2,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46829360093",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "v2.6.18",
+    "id": 46838385107,
+    "minutes": 22.2,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46838385107",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46842456134,
+    "minutes": 23.4,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46842456134",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46844643057,
+    "minutes": 9.7,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46844643057",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "main",
+    "id": 46852883995,
+    "minutes": 0.1,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46852883995",
+    "workflow": "Images"
+   },
+   {
+    "conclusion": "failure",
+    "head_branch": "main",
+    "id": 46821875510,
+    "minutes": 10.2,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46821875510",
+    "workflow": "Nightly security"
+   },
+   {
+    "conclusion": "success",
+    "head_branch": "v2.6.18",
+    "id": 46838385100,
+    "minutes": 4.6,
+    "repo": "tacplus",
+    "url": "https://github.com/tacplus-dev/tacplus/actions/runs/46838385100",
+    "workflow": "Release"
+   }
+  ]
+ },
+ "backports": {
+  "deploymentproxy": {
+   "lines": [
+    {
+     "ci": {
+      "at": "2026-11-28T21:00:37Z",
+      "days": 3.5,
+      "last_green": "2026-11-28T21:00:37Z",
+      "run": "https://github.com/tacplus-dev/deploymentproxy/actions/runs/46189331464",
+      "state": "green",
+      "workflow": "ci.yml"
+     },
+     "line": "release/0.2",
+     "pinned": true,
+     "released": "2026-11-02T17:44:21Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v0.2.3",
+     "unreleased": 20,
+     "unreleased_days": 24.4
+    }
+   ],
+   "pulls": [
+    {
+     "age_days": 0.4,
+     "created": "2026-12-01T22:59:08Z",
+     "issue": 51,
+     "labelled": false,
+     "line": "release/0.2",
+     "number": 52,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/0.2] TenantNamespace: drop the cluster-wide delete on networkpolicies (#24)",
+     "url": "https://github.com/tacplus-dev/deploymentproxy/pull/52",
+     "why": [
+      "its main issue #51 open"
+     ]
+    },
+    {
+     "age_days": 0.4,
+     "created": "2026-12-02T01:00:45Z",
+     "issue": 55,
+     "labelled": false,
+     "line": "release/0.2",
+     "number": 56,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/0.2] Dockerfile: upgrade the build stage's OpenSSL to 3.5.9-r1 (#29)",
+     "url": "https://github.com/tacplus-dev/deploymentproxy/pull/56",
+     "why": [
+      "its main issue #55 open"
+     ]
+    }
+   ]
+  },
+  "eventbus": {
+   "lines": [
+    {
+     "ci": {
+      "at": null,
+      "days": null,
+      "last_green": null,
+      "run": null,
+      "state": "unreadable: gh exit 1: gh: Not Found (HTTP 404)",
+      "workflow": "ci.yml"
+     },
+     "line": "release/0.1",
+     "pinned": true,
+     "released": "2026-11-06T11:16:52Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v0.1.4",
+     "unreleased": 9,
+     "unreleased_days": 4.1
+    }
+   ],
+   "pulls": []
+  },
+  "gateway": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/0.1",
+     "pinned": null,
+     "released": "2026-11-06T21:36:06Z",
+     "retired": "2026-12-01, Jody: no external release exists, and an obsolete internal line is not patched; the fleet (fleet-seatrials fleet.lock) runs gateway 0.3.1",
+     "supported": false,
+     "tag": "v0.1.3",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/0.2",
+     "pinned": null,
+     "released": "2026-11-22T15:38:36Z",
+     "retired": "2026-12-01, Jody: no external release exists, and an obsolete internal line is not patched; the fleet (fleet-seatrials fleet.lock) runs gateway 0.3.1",
+     "supported": false,
+     "tag": "v0.2.0",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": {
+      "at": null,
+      "days": null,
+      "last_green": null,
+      "run": null,
+      "state": "unreadable: gh exit 1: gh: Not Found (HTTP 404)",
+      "workflow": "ci.yml"
+     },
+     "line": "release/0.3",
+     "pinned": true,
+     "released": "2026-11-23T17:59:56Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v0.3.1",
+     "unreleased": 10,
+     "unreleased_days": 3.9
+    }
+   ],
+   "pulls": []
+  },
+  "kernel": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/0.1",
+     "pinned": null,
+     "released": "2026-11-06T23:53:53Z",
+     "retired": "2026-12-01, Jody: no external release exists, and an obsolete internal line is not patched; the fleet (fleet-seatrials fleet.lock) runs kernel 0.2.2",
+     "supported": false,
+     "tag": "v0.1.7",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": {
+      "at": null,
+      "days": null,
+      "last_green": null,
+      "run": null,
+      "state": "unreadable: gh exit 1: gh: Not Found (HTTP 404)",
+      "workflow": "ci.yml"
+     },
+     "line": "release/0.2",
+     "pinned": true,
+     "released": "2026-11-28T07:55:25Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v0.2.2",
+     "unreleased": 6,
+     "unreleased_days": 3
+    }
+   ],
+   "pulls": []
+  },
+  "llmproxy": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/0.1",
+     "pinned": null,
+     "released": "2026-10-27T15:43:37Z",
+     "retired": "2026-12-01, Jody: no external release exists, and an obsolete internal line is not patched; the fleet (fleet-seatrials fleet.lock) runs llmproxy 0.2.5",
+     "supported": false,
+     "tag": "v0.1.6",
+     "unreleased": 0,
+     "unreleased_days": null
+    }
+   ],
+   "pulls": []
+  },
+  "operator": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/0.1",
+     "pinned": null,
+     "released": "2026-11-06T12:12:31Z",
+     "retired": "2026-11-29, Jody: v0.3.0 carries all of it plus #2 and #57, seatrials runs 0.3; the line cannot pass its gates against today's registry (#59)",
+     "supported": false,
+     "tag": "v0.1.5",
+     "unreleased": 0,
+     "unreleased_days": null
+    }
+   ],
+   "pulls": []
+  },
+  "stratum": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/0.1",
+     "pinned": null,
+     "released": "2026-11-06T23:24:13Z",
+     "retired": "2026-12-01, Jody: no external release exists, and an obsolete internal line is not patched; the fleet (fleet-seatrials fleet.lock) runs stratum 0.2.6",
+     "supported": false,
+     "tag": "v0.1.1",
+     "unreleased": 0,
+     "unreleased_days": null
+    }
+   ],
+   "pulls": []
+  },
+  "tacplus": {
+   "lines": [
+    {
+     "ci": null,
+     "line": "release/2.0",
+     "pinned": null,
+     "released": "2026-10-15T22:36:10Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.0.32",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/2.1",
+     "pinned": null,
+     "released": "2026-10-21T01:19:48Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.1.25",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/2.2",
+     "pinned": null,
+     "released": "2026-10-25T17:13:37Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.2.22",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/2.3",
+     "pinned": null,
+     "released": "2026-10-25T18:12:23Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.3.24",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/2.4",
+     "pinned": null,
+     "released": "2026-10-27T12:14:04Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.4.24",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": null,
+     "line": "release/2.5",
+     "pinned": null,
+     "released": "2026-10-28T13:35:08Z",
+     "retired": "2026-12-01, Jody: a line is patched only if it is a release line in use, or main; nothing runs this line (nothing is in production; the services are on 2.6 and moving to 2.7)",
+     "supported": false,
+     "tag": "v2.5.25",
+     "unreleased": 0,
+     "unreleased_days": null
+    },
+    {
+     "ci": {
+      "at": "2026-11-28T13:01:23Z",
+      "days": 3.9,
+      "last_green": "2026-11-28T13:01:23Z",
+      "run": "https://github.com/tacplus-dev/tacplus/actions/runs/46147517001",
+      "state": "green",
+      "workflow": "ci.yml"
+     },
+     "line": "release/2.6",
+     "pinned": true,
+     "released": "2026-11-04T22:16:53Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v2.6.18",
+     "unreleased": 8,
+     "unreleased_days": 7.2
+    },
+    {
+     "ci": {
+      "at": null,
+      "days": null,
+      "last_green": null,
+      "run": null,
+      "state": "none",
+      "workflow": "ci.yml"
+     },
+     "line": "release/2.7",
+     "pinned": true,
+     "released": "2026-11-26T18:10:06Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v2.7.3",
+     "unreleased": 7,
+     "unreleased_days": 0.5
+    },
+    {
+     "ci": {
+      "at": null,
+      "days": null,
+      "last_green": null,
+      "run": null,
+      "state": "none",
+      "workflow": "ci.yml"
+     },
+     "line": "release/2.8",
+     "pinned": true,
+     "released": "2026-12-01T12:32:03Z",
+     "retired": null,
+     "supported": true,
+     "tag": "v2.8.0",
+     "unreleased": 7,
+     "unreleased_days": 0.5
+    }
+   ],
+   "pulls": [
+    {
+     "age_days": 22.7,
+     "created": "2026-11-09T17:20:51Z",
+     "issue": 455,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 496,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.6] cross-test/server-runtime: build and pass again, and run it in just gates (#455)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/496",
+     "why": [
+      "its main issue #455 open"
+     ]
+    },
+    {
+     "age_days": 11,
+     "created": "2026-11-21T10:13:13Z",
+     "issue": 947,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 948,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.6] images: Swift 6.4.3 (#947)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/948",
+     "why": [
+      "its main issue #947 open"
+     ]
+    },
+    {
+     "age_days": 0.6,
+     "created": "2026-12-01T19:44:22Z",
+     "issue": 1075,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1085,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.6] formatter: read and write through os.Root, skip symlinks (#578)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1085",
+     "why": [
+      "its merge state DIRTY",
+      "its main issue #1075 open"
+     ]
+    },
+    {
+     "age_days": 0.6,
+     "created": "2026-12-01T20:17:35Z",
+     "issue": 1077,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1098,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.6] TypeScript chassis: engines.node is dependencies.yaml's tools.node (#318, #1077)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1098",
+     "why": [
+      "its merge state UNSTABLE",
+      "its checks not green",
+      "its main issue #1077 open"
+     ]
+    },
+    {
+     "age_days": 0.6,
+     "created": "2026-12-01T20:20:17Z",
+     "issue": 1074,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1104,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.6] Generated Rust chassis: parse PEM with rustls-pki-types, drop rustls-pemfile (#308, #1074)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1104",
+     "why": [
+      "its main issue #1074 open"
+     ]
+    },
+    {
+     "age_days": 0.1,
+     "created": "2026-12-02T08:28:01Z",
+     "issue": 1060,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1195,
+     "ready": true,
+     "ready_days": 0,
+     "title": "[release/2.6] Java FromJson: read well-known types from any JSON form (#1060)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1195",
+     "why": []
+    },
+    {
+     "age_days": 0,
+     "created": "2026-12-02T08:38:38Z",
+     "issue": 1065,
+     "labelled": false,
+     "line": "release/2.7",
+     "number": 1196,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.7] Relock the build image to the line's own, with OpenJML in /opt/openjml (#1065)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1196",
+     "why": [
+      "its main issue #1065 open"
+     ]
+    },
+    {
+     "age_days": 0,
+     "created": "2026-12-02T08:38:41Z",
+     "issue": 1065,
+     "labelled": false,
+     "line": "release/2.8",
+     "number": 1197,
+     "ready": false,
+     "ready_days": null,
+     "title": "[release/2.8] Relock the build image to the line's own, with OpenJML in /opt/openjml (#1065)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1197",
+     "why": [
+      "its main issue #1065 open"
+     ]
+    },
+    {
+     "age_days": 0,
+     "created": "2026-12-02T09:44:28Z",
+     "issue": 713,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1206,
+     "ready": true,
+     "ready_days": 0,
+     "title": "[release/2.6] Go stream-expiry, keepalive and flow-control tests serve on the listener they bind; the long-token control measures the stream (#713, #689)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1206",
+     "why": []
+    },
+    {
+     "age_days": 0,
+     "created": "2026-12-02T09:47:13Z",
+     "issue": 359,
+     "labelled": false,
+     "line": "release/2.6",
+     "number": 1207,
+     "ready": true,
+     "ready_days": 0,
+     "title": "[release/2.6] Go chassis TLS: verify the peer on resumed sessions; clear gosec G402/G123/G115/G404/G703/G704 (#359)",
+     "url": "https://github.com/tacplus-dev/tacplus/pull/1207",
+     "why": []
+    }
+   ]
+  }
+ },
+ "blockers_closed": [
+  {
+   "age_days": 36.3,
+   "blockers": [
+    "looper#17",
+    "looper#12",
+    "blobstore#1"
+   ],
+   "closed": "2026-12-02T07:09:24Z",
+   "created": "2026-10-27T02:02:05Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 2,
+   "repo": "blobstore",
+   "title": "Release: tag vMAJOR.MINOR.PATCH (start at v0.1.0) and publish its image",
+   "url": "https://github.com/tacplus-dev/blobstore/issues/2",
+   "waiting_hours": 2.54
+  },
+  {
+   "age_days": 36.3,
+   "blockers": [
+    "looper#17",
+    "looper#12",
+    "people#1"
+   ],
+   "closed": "2026-12-02T07:09:24Z",
+   "created": "2026-10-27T02:02:31Z",
+   "held": [
+    "needs-decision"
+   ],
+   "number": 2,
+   "repo": "people",
+   "title": "Release: tag vMAJOR.MINOR.PATCH (start at v0.1.0) and publish its image",
+   "url": "https://github.com/tacplus-dev/people/issues/2",
+   "waiting_hours": 2.54
+  },
+  {
+   "age_days": 35.6,
+   "blockers": [
+    "looper#17"
+   ],
+   "closed": "2026-12-02T07:09:24Z",
+   "created": "2026-10-27T18:51:43Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 15,
+   "repo": "looper",
+   "title": "Looper image separate from the build image: branch \u2192 start a build \u2192 land on main only on a passing build",
+   "url": "https://github.com/tacplus-dev/looper/issues/15",
+   "waiting_hours": 2.54
+  },
+  {
+   "age_days": 35.6,
+   "blockers": [
+    "looper#17"
+   ],
+   "closed": "2026-12-02T07:09:24Z",
+   "created": "2026-10-27T19:54:36Z",
+   "held": [
+    "needs-decision"
+   ],
+   "number": 194,
+   "repo": "tacplus",
+   "title": "Move tacplus CI, images, releases and nightlies from GitHub Actions to the GitLab build pipeline",
+   "url": "https://github.com/tacplus-dev/tacplus/issues/194",
+   "waiting_hours": 2.54
+  },
+  {
+   "age_days": 35.6,
+   "blockers": [
+    "looper#17"
+   ],
+   "closed": "2026-12-02T07:09:24Z",
+   "created": "2026-10-27T19:56:00Z",
+   "held": [
+    "needs-decision"
+   ],
+   "number": 18,
+   "repo": "looper",
+   "title": "Retire GitHub Actions in every repo (looper, nsproxy, llmproxy, website, planning-files everywhere)",
+   "url": "https://github.com/tacplus-dev/looper/issues/18",
+   "waiting_hours": 2.54
+  },
+  {
+   "age_days": 34.3,
+   "blockers": [
+    "tacplus#262"
+   ],
+   "closed": "2026-12-01T05:32:35Z",
+   "created": "2026-10-29T01:44:07Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 206,
+   "repo": "tacplus",
+   "title": "flock state: spec.service_state with label flock, field merge rules, generated merge, duplicate detection and deletion marks",
+   "url": "https://github.com/tacplus-dev/tacplus/issues/206",
+   "waiting_hours": 28.16
+  },
+  {
+   "age_days": 33.5,
+   "blockers": [
+    "tacplus#224",
+    "tacplus#954",
+    "tacplus#955"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-10-29T21:18:28Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 15,
+   "repo": "oauth",
+   "title": "Sign-in: per-tenant OIDC IdPs, Custom domain lookup, fresh-sign-in legs for binding and linking",
+   "url": "https://github.com/tacplus-dev/oauth/issues/15",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 31.7,
+   "blockers": [
+    "tacplus#321",
+    "tacplus#322",
+    "tacplus#323"
+   ],
+   "closed": "2026-12-02T08:51:21Z",
+   "created": "2026-10-31T17:32:15Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 259,
+   "repo": "tacplus",
+   "title": "Long-lived streams survive token expiry by make-before-break rotation; the member port moves onto gRPC",
+   "url": "https://github.com/tacplus-dev/tacplus/issues/259",
+   "waiting_hours": 0.84
+  },
+  {
+   "age_days": 31.5,
+   "blockers": [
+    "fleet-seatrials#4"
+   ],
+   "closed": "2026-11-23T08:02:16Z",
+   "created": "2026-10-31T22:16:53Z",
+   "held": [
+    "not approved"
+   ],
+   "number": 14,
+   "repo": "llmproxy",
+   "title": "Go live: OpenAI and Google (data terms accepted 2026-10-31); blocked on Vertex enablement and the OpenAI WIF provider",
+   "url": "https://github.com/tacplus-dev/llmproxy/issues/14",
+   "waiting_hours": 217.66
+  },
+  {
+   "age_days": 31.3,
+   "blockers": [
+    "tacplus#262"
+   ],
+   "closed": "2026-12-01T05:32:35Z",
+   "created": "2026-11-01T03:09:22Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 17,
+   "repo": "operator",
+   "title": "The uni-config defines a deployment entirely: the pipeline assembles it (config + GitLab secrets); the operator consumes only it; no per-pod env vars",
+   "url": "https://github.com/tacplus-dev/operator/issues/17",
+   "waiting_hours": 28.16
+  },
+  {
+   "age_days": 29,
+   "blockers": [
+    "tacplus#313",
+    "tacplus#327",
+    "tacplus#955",
+    "stratum#36",
+    "tacplus#954"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-11-03T10:01:56Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 29,
+   "repo": "stratum",
+   "title": "Record writes drop the inbound trace_id on their redo Append (RedoAppend has no field 200), and no test asserts propagation",
+   "url": "https://github.com/tacplus-dev/stratum/issues/29",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 27.6,
+   "blockers": [
+    "cloud#15",
+    "registry#21"
+   ],
+   "closed": "2026-11-30T20:05:41Z",
+   "created": "2026-11-04T19:41:50Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 1,
+   "repo": "onscreen",
+   "title": "Backend: the OnScreen model (items, states, what waits on what), polled from GitHub, GitLab and the cluster, served by a generated Watch",
+   "url": "https://github.com/tacplus-dev/onscreen/issues/1",
+   "waiting_hours": 37.61
+  },
+  {
+   "age_days": 23.7,
+   "blockers": [
+    "oauth#23",
+    "oauth#26",
+    "oauth#27"
+   ],
+   "closed": "2026-12-02T08:26:01Z",
+   "created": "2026-11-08T15:56:46Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 22,
+   "repo": "oauth",
+   "title": "Release image runs as root: semgrep missing-user-entrypoint (HIGH) on Dockerfile:30 fails the build's security checks",
+   "url": "https://github.com/tacplus-dev/oauth/issues/22",
+   "waiting_hours": 1.27
+  },
+  {
+   "age_days": 12.5,
+   "blockers": [
+    "tacplus#927",
+    "kernel#69",
+    "tacplus#1019"
+   ],
+   "closed": "2026-12-01T15:31:44Z",
+   "created": "2026-11-19T22:30:39Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 70,
+   "repo": "kernel",
+   "title": "Tenant config reaches the kernel by push: a kernel-declared config_slice, a generated publisher on the tenant's Stratum side",
+   "url": "https://github.com/tacplus-dev/kernel/issues/70",
+   "waiting_hours": 18.17
+  },
+  {
+   "age_days": 8.3,
+   "blockers": [
+    "tacplus#954",
+    "tacplus#1052",
+    "fleet-seatrials#113"
+   ],
+   "closed": "2026-12-02T07:59:34Z",
+   "created": "2026-11-24T01:28:14Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 73,
+   "repo": "fleet-seatrials",
+   "title": "Build the fleet's gateway with tacplus fleet gateway: gateway 0.3, tacplus 2.7, the lock's gateway: section, --check, tenantecho's page served (tacplus#195)",
+   "url": "https://github.com/tacplus-dev/fleet-seatrials/issues/73",
+   "waiting_hours": 1.71
+  },
+  {
+   "age_days": 7.7,
+   "blockers": [
+    "cluster#60",
+    "stratum#36"
+   ],
+   "closed": "2026-12-02T03:44:14Z",
+   "created": "2026-11-24T16:52:02Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 45,
+   "repo": "stratum",
+   "title": "Release image base pinned by digest, not the floating tag",
+   "url": "https://github.com/tacplus-dev/stratum/issues/45",
+   "waiting_hours": 5.96
+  },
+  {
+   "age_days": 7.6,
+   "blockers": [
+    "looper#242",
+    "looper#243",
+    "fleet-seatrials#113",
+    "fleet-seatrials#111"
+   ],
+   "closed": "2026-12-02T07:59:34Z",
+   "created": "2026-11-24T19:29:03Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 78,
+   "repo": "fleet-seatrials",
+   "title": "Drop deploy/operator-role.yaml for the cluster's deployment-operator Role; apply names a TenantNamespace not Ready (cluster#59)",
+   "url": "https://github.com/tacplus-dev/fleet-seatrials/issues/78",
+   "waiting_hours": 1.71
+  },
+  {
+   "age_days": 7.6,
+   "blockers": [
+    "cloud#107",
+    "looper#242",
+    "looper#243"
+   ],
+   "closed": "2026-12-01T22:29:56Z",
+   "created": "2026-11-24T20:23:26Z",
+   "held": [
+    "needs-decision"
+   ],
+   "number": 61,
+   "repo": "cluster",
+   "title": "pool.yaml: looper max_nodes 2 -> 4 (Jody's yes 2026-11-24), after cloud applies",
+   "url": "https://github.com/tacplus-dev/cluster/issues/61",
+   "waiting_hours": 11.2
+  },
+  {
+   "age_days": 4.4,
+   "blockers": [
+    "tacplus#1019"
+   ],
+   "closed": "2026-12-01T15:31:44Z",
+   "created": "2026-11-28T00:25:08Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 75,
+   "repo": "kernel",
+   "title": "Product layer: hold sys tenantdeletion.TenantDeletions, one row per tombstoned tid (for tacplus#475)",
+   "url": "https://github.com/tacplus-dev/kernel/issues/75",
+   "waiting_hours": 18.17
+  },
+  {
+   "age_days": 3,
+   "blockers": [
+    "tacplus#954"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-11-29T09:40:04Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 85,
+   "repo": "kernel",
+   "title": "tacplus floor 2.6 is behind the latest released line (2.7): move the floor to 2.7 once build:2.7 is published",
+   "url": "https://github.com/tacplus-dev/kernel/issues/85",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 3,
+   "blockers": [
+    "tacplus#954"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-11-29T09:43:01Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 57,
+   "repo": "stratum",
+   "title": "tacplus floor is 2.6; 2.7 is released (v2.7.0), its build image not yet published",
+   "url": "https://github.com/tacplus-dev/stratum/issues/57",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 3,
+   "blockers": [
+    "tacplus#954"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-11-29T09:43:49Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 25,
+   "repo": "messaging",
+   "title": "tacplus floor is 2.6; 2.7 is released (v2.7.0), its build image not yet published",
+   "url": "https://github.com/tacplus-dev/messaging/issues/25",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 3,
+   "blockers": [
+    "tacplus#954"
+   ],
+   "closed": "2026-12-01T14:36:36Z",
+   "created": "2026-11-29T09:44:29Z",
+   "held": [
+    "looper:merge-request"
+   ],
+   "number": 43,
+   "repo": "eventbus",
+   "title": "tacplus floor 2.6 is behind the latest released line (2.7): move the floor to 2.7 once build:2.7 is published",
+   "url": "https://github.com/tacplus-dev/eventbus/issues/43",
+   "waiting_hours": 19.09
+  },
+  {
+   "age_days": 1.4,
+   "blockers": [
+    "looper#172"
+   ],
+   "closed": "2026-12-01T13:41:42Z",
+   "created": "2026-12-01T00:06:07Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 315,
+   "repo": "looper",
+   "title": "tacplus branch releases still red at publish: ci/ pins the looper image of 15d4fba, before #302's fix",
+   "url": "https://github.com/tacplus-dev/looper/issues/315",
+   "waiting_hours": 20
+  },
+  {
+   "age_days": 1,
+   "blockers": [
+    "tacplus#1021 (pull request, merged)"
+   ],
+   "closed": "2026-12-01T20:18:44Z",
+   "created": "2026-12-01T09:39:03Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 1065,
+   "repo": "tacplus",
+   "title": "The release build of release/2.7 is red at b7aa5a7",
+   "url": "https://github.com/tacplus-dev/tacplus/issues/1065",
+   "waiting_hours": 13.39
+  },
+  {
+   "age_days": 0.5,
+   "blockers": [
+    "fleet-seatrials#113"
+   ],
+   "closed": "2026-12-02T07:59:34Z",
+   "created": "2026-12-01T22:41:55Z",
+   "held": [
+    "Backed-off"
+   ],
+   "number": 112,
+   "repo": "fleet-seatrials",
+   "title": "Release cycle: build the components' heads together on a schedule, run the suite, file each failure on its owner",
+   "url": "https://github.com/tacplus-dev/fleet-seatrials/issues/112",
+   "waiting_hours": 1.71
+  },
+  {
+   "age_days": 0.1,
+   "blockers": [
+    "tacplus#1186 (pull request, merged)"
+   ],
+   "closed": "2026-12-02T09:55:19Z",
+   "created": "2026-12-02T06:30:52Z",
+   "held": [
+    "looper:in-progress"
+   ],
+   "number": 1185,
+   "repo": "tacplus",
+   "title": "Backport #753 again: #1157 into release/2.6 has red checks",
+   "url": "https://github.com/tacplus-dev/tacplus/issues/1185",
+   "waiting_hours": 0
+  }
+ ],
+ "blockers_open": {
+  "blockers": 93,
+  "issues": 145,
+  "pr_days": 1,
+  "pulls": [
+   {
+    "age_days": 30.5,
+    "base": "main",
+    "created": "2026-11-01T22:35:17Z",
+    "kind": "pull request",
+    "number": 6,
+    "ref": "registry#6",
+    "repo": "registry",
+    "state": "open",
+    "title": "register chaos-controller and chaos-wedge: tacplus's chaos system",
+    "url": "https://github.com/tacplus-dev/registry/pull/6",
+    "waiters": 1,
+    "waiting": [
+     "chaos#1"
+    ]
+   }
+  ],
+  "top": [
+   {
+    "age_days": 22,
+    "created": "2026-11-10T08:41:26Z",
+    "kind": "issue",
+    "number": 15,
+    "ref": "messaging#15",
+    "repo": "messaging",
+    "state": "open",
+    "title": "Security: rmcp 3.4.1 (RUSTSEC-2026-0461, -0462, -0457) via generated messaging-model; relock to 3.9.0",
+    "url": "https://github.com/tacplus-dev/messaging/issues/15",
+    "waiters": 10,
+    "waiting": [
+     "messaging#7",
+     "messaging#14",
+     "messaging#16",
+     "messaging#17",
+     "messaging#18"
+    ]
+   },
+   {
+    "age_days": 18,
+    "created": "2026-11-14T09:09:34Z",
+    "kind": "issue",
+    "number": 18,
+    "ref": "messaging#18",
+    "repo": "messaging",
+    "state": "open",
+    "title": "Security: cargo-deny fails 22 tacplus-generated chassis crates as unlicensed; pin the tacplus patch with tacplus#368",
+    "url": "https://github.com/tacplus-dev/messaging/issues/18",
+    "waiters": 10,
+    "waiting": [
+     "messaging#7",
+     "messaging#14",
+     "messaging#15",
+     "messaging#16",
+     "messaging#17"
+    ]
+   },
+   {
+    "age_days": 36.6,
+    "created": "2026-10-26T18:31:46Z",
+    "kind": "issue",
+    "number": 1,
+    "ref": "fleet-dev#1",
+    "repo": "fleet-dev",
+    "state": "open",
+    "title": "Move the fleet to tacplus 2.4",
+    "url": "https://github.com/tacplus-dev/fleet-dev/issues/1",
+    "waiters": 8,
+    "waiting": [
+     "fleet-dev#3",
+     "fleet-dev#7",
+     "fleet-dev#8",
+     "fleet-dev#9",
+     "fleet-dev#11"
+    ]
+   },
+   {
+    "age_days": 24.4,
+    "created": "2026-11-08T00:18:03Z",
+    "kind": "issue",
+    "number": 15,
+    "ref": "mailbox#15",
+    "repo": "mailbox",
+    "state": "open",
+    "title": "Build security floor: cargo-deny fails 22 tacplus-generated chassis crates as unlicensed",
+    "url": "https://github.com/tacplus-dev/mailbox/issues/15",
+    "waiters": 7,
+    "waiting": [
+     "mailbox#16",
+     "mailbox#17",
+     "mailbox#18",
+     "mailbox#19",
+     "mailbox#20"
+    ]
+   },
+   {
+    "age_days": 23.7,
+    "created": "2026-11-08T15:56:57Z",
+    "kind": "issue",
+    "number": 14,
+    "ref": "messaging#14",
+    "repo": "messaging",
+    "state": "open",
+    "title": "Release image runs as root: semgrep missing-user-entrypoint (HIGH) on Dockerfile:4 fails the build's security checks",
+    "url": "https://github.com/tacplus-dev/messaging/issues/14",
+    "waiters": 7,
+    "waiting": [
+     "messaging#16",
+     "messaging#18",
+     "messaging#19",
+     "messaging#20",
+     "messaging#22"
+    ]
+   },
+   {
+    "age_days": 23.7,
+    "created": "2026-11-08T15:56:46Z",
+    "kind": "issue",
+    "number": 22,
+    "ref": "oauth#22",
+    "repo": "oauth",
+    "state": "open",
+    "title": "Release image runs as root: semgrep missing-user-entrypoint (HIGH) on Dockerfile:30 fails the build's security checks",
+    "url": "https://github.com/tacplus-dev/oauth/issues/22",
+    "waiters": 6,
+    "waiting": [
+     "oauth#5",
+     "oauth#24",
+     "oauth#28",
+     "oauth#29",
+     "oauth#30"
+    ]
+   },
+   {
+    "age_days": 22,
+    "created": "2026-11-10T08:54:17Z",
+    "kind": "issue",
+    "number": 16,
+    "ref": "mailbox#16",
+    "repo": "mailbox",
+    "state": "open",
+    "title": "Security: rmcp 3.4.1 (RUSTSEC-2026-0461, -0462, -0457) via generated mailbox-model; relock to 3.9.0",
+    "url": "https://github.com/tacplus-dev/mailbox/issues/16",
+    "waiters": 6,
+    "waiting": [
+     "mailbox#17",
+     "mailbox#18",
+     "mailbox#19",
+     "mailbox#20",
+     "mailbox#23"
+    ]
+   },
+   {
+    "age_days": 31.3,
+    "created": "2026-11-01T03:09:22Z",
+    "kind": "issue",
+    "number": 17,
+    "ref": "operator#17",
+    "repo": "operator",
+    "state": "open",
+    "title": "The uni-config defines a deployment entirely: the pipeline assembles it (config + GitLab secrets); the operator consumes only it; no per-pod env vars",
+    "url": "https://github.com/tacplus-dev/operator/issues/17",
+    "waiters": 4,
+    "waiting": [
+     "fleet-seatrials#28",
+     "kernel#35",
+     "fleet-seatrials#58",
+     "operator#70"
+    ]
+   },
+   {
+    "age_days": 20,
+    "created": "2026-11-12T10:05:34Z",
+    "kind": "issue",
+    "number": 49,
+    "ref": "kernel#49",
+    "repo": "kernel",
+    "state": "open",
+    "title": "gitleaks generic-api-key at server/src/main/java/com/github/tacplusdev/kernel/cluster/IdentityServiceImpl.java:295: a KeyType switch arm, not a secret (fails the build)",
+    "url": "https://github.com/tacplus-dev/kernel/issues/49",
+    "waiters": 4,
+    "waiting": [
+     "kernel#47",
+     "kernel#56",
+     "kernel#57",
+     "kernel#58"
+    ]
+   },
+   {
+    "age_days": 20,
+    "created": "2026-11-12T10:05:35Z",
+    "kind": "issue",
+    "number": 50,
+    "ref": "kernel#50",
+    "repo": "kernel",
+    "state": "open",
+    "title": "gitleaks private-key at server/src/main/java/com/github/tacplusdev/kernel/cluster/KeyRotator.java:667: PEM armour of a runtime-generated key, not a secret (fails the build)",
+    "url": "https://github.com/tacplus-dev/kernel/issues/50",
+    "waiters": 4,
+    "waiting": [
+     "kernel#47",
+     "kernel#56",
+     "kernel#57",
+     "kernel#58"
+    ]
+   }
+  ]
+ },
+ "builds": {
+  "again": [],
+  "builds": 6,
+  "by_hour": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "commits": 6,
+  "duplicates": 0,
+  "per_commit": 1,
+  "unread": 0
+ },
+ "capacity": {
+  "one_more_node": {
+   "machine": "c4a-standard-2",
+   "usd_day": 2.14,
+   "usd_hour": 0.089
+  },
+  "one_more_vm": {
+   "machine": "t2a-standard-8",
+   "usd_day": 7.39,
+   "usd_hour": 0.308
+  },
+  "pool_full": {
+   "full": 0,
+   "pending": 0,
+   "pods": 853
+  },
+  "queue_minutes": {
+   "max": 6.3,
+   "n": 853,
+   "p50": 0,
+   "p90": 0.1
+  },
+  "waiting_for_room": {
+   "by_repo": {},
+   "hours": 0,
+   "issues": 0,
+   "jobs": []
+  }
+ },
+ "check_lag": {
+  "admiral": {
+   "lag_minutes": {
+    "max": 92.9,
+    "n": 1,
+    "p50": 92.9,
+    "p90": 92.9
+   },
+   "main": "0b259e3ecc45",
+   "main_green": "0b259e3ecc45",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "blobstore": {
+   "lag_minutes": {
+    "max": 90.3,
+    "n": 3,
+    "p50": 89.2,
+    "p90": 90.3
+   },
+   "main": "3e984bcc5f32",
+   "main_green": "3e984bcc5f32",
+   "merges": 3,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "chaos": {
+   "lag_minutes": {
+    "max": 94.3,
+    "n": 1,
+    "p50": 94.3,
+    "p90": 94.3
+   },
+   "main": "f0746378793a",
+   "main_green": "f0746378793a",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "cloud": {
+   "lag_minutes": {
+    "max": 152.7,
+    "n": 14,
+    "p50": 83.4,
+    "p90": 150.7
+   },
+   "main": "49d87482660b",
+   "main_green": "5fe066883e31",
+   "merges": 14,
+   "oldest_unchecked_minutes": 130.9,
+   "unchecked": 2
+  },
+  "cluster": {
+   "lag_minutes": {
+    "max": 190.9,
+    "n": 5,
+    "p50": 164.3,
+    "p90": 190.9
+   },
+   "main": "711e0f9de2d2",
+   "main_green": "51a2ab9b5638",
+   "merges": 5,
+   "oldest_unchecked_minutes": 86.9,
+   "unchecked": 2
+  },
+  "coop": {
+   "lag_minutes": {
+    "max": 93.7,
+    "n": 4,
+    "p50": 74.8,
+    "p90": 93.7
+   },
+   "main": "22e8b74bca64",
+   "main_green": "22e8b74bca64",
+   "merges": 4,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "deploymentproxy": {
+   "lag_minutes": {
+    "max": 104,
+    "n": 3,
+    "p50": 57.3,
+    "p90": 104
+   },
+   "main": "f1eb49c5cdee",
+   "main_green": "dd492ee43087",
+   "merges": 3,
+   "oldest_unchecked_minutes": 0.9,
+   "unchecked": 1
+  },
+  "doppelganger": {
+   "lag_minutes": {
+    "max": 88.2,
+    "n": 1,
+    "p50": 88.2,
+    "p90": 88.2
+   },
+   "main": "763fdd959e73",
+   "main_green": "763fdd959e73",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "eventbus": {
+   "lag_minutes": {
+    "max": 158.5,
+    "n": 1,
+    "p50": 158.5,
+    "p90": 158.5
+   },
+   "main": "319a4febc773",
+   "main_green": "319a4febc773",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "fleet-dev": {
+   "lag_minutes": {
+    "max": 135.1,
+    "n": 3,
+    "p50": 57.9,
+    "p90": 135.1
+   },
+   "main": "2d38546ead35",
+   "main_green": "8c025ac34ea8",
+   "merges": 3,
+   "oldest_unchecked_minutes": 1.2,
+   "unchecked": 1
+  },
+  "fleet-seatrials": {
+   "lag_minutes": {
+    "max": 108,
+    "n": 3,
+    "p50": 102.8,
+    "p90": 108
+   },
+   "main": "3d681ecb7edb",
+   "main_green": "463a420e5422",
+   "merges": 3,
+   "oldest_unchecked_minutes": 108,
+   "unchecked": 2
+  },
+  "fleetbox": {
+   "lag_minutes": {
+    "max": 139.9,
+    "n": 3,
+    "p50": 57.4,
+    "p90": 139.9
+   },
+   "main": "efdfae22eaa8",
+   "main_green": "d91f243a8f4f",
+   "merges": 3,
+   "oldest_unchecked_minutes": 0.9,
+   "unchecked": 1
+  },
+  "gateway": {
+   "lag_minutes": {
+    "max": 244.2,
+    "n": 5,
+    "p50": 69.2,
+    "p90": 244.2
+   },
+   "main": "7156e0c9a529",
+   "main_green": "be7a729a69a4",
+   "merges": 5,
+   "oldest_unchecked_minutes": 0.9,
+   "unchecked": 1
+  },
+  "kernel": {
+   "lag_minutes": {
+    "max": 275.5,
+    "n": 3,
+    "p50": 202.1,
+    "p90": 275.5
+   },
+   "main": "46883976bdfb",
+   "main_green": "46883976bdfb",
+   "merges": 3,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "launcher": {
+   "lag_minutes": {
+    "max": 126.2,
+    "n": 2,
+    "p50": 103.7,
+    "p90": 126.2
+   },
+   "main": "91786675d340",
+   "main_green": "91786675d340",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "llmproxy": {
+   "lag_minutes": {
+    "max": 72.6,
+    "n": 5,
+    "p50": 69.8,
+    "p90": 72.6
+   },
+   "main": "bdd8a44bae33",
+   "main_green": "5acd6a2f47da",
+   "merges": 5,
+   "oldest_unchecked_minutes": 0.7,
+   "unchecked": 1
+  },
+  "looper": {
+   "lag_minutes": {
+    "max": 183.2,
+    "n": 24,
+    "p50": 103.6,
+    "p90": 154.2
+   },
+   "main": "200a3d2b34f2",
+   "main_green": "bce064e536aa",
+   "merges": 24,
+   "oldest_unchecked_minutes": 0.3,
+   "unchecked": 1
+  },
+  "mailbox": {
+   "lag_minutes": null,
+   "main": null,
+   "main_green": "2adb1712dfb2",
+   "merges": 0,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "messaging": {
+   "lag_minutes": null,
+   "main": null,
+   "main_green": "a9a60707bb67",
+   "merges": 0,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "oauth": {
+   "lag_minutes": {
+    "max": 92.9,
+    "n": 6,
+    "p50": 5.1,
+    "p90": 92.9
+   },
+   "main": "1ed08a29604b",
+   "main_green": "811c919fc26e",
+   "merges": 6,
+   "oldest_unchecked_minutes": 5.1,
+   "unchecked": 3
+  },
+  "onscreen": {
+   "lag_minutes": {
+    "max": 138.1,
+    "n": 2,
+    "p50": 97.6,
+    "p90": 138.1
+   },
+   "main": "f93f3b8c842b",
+   "main_green": "f93f3b8c842b",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "opa": {
+   "lag_minutes": {
+    "max": 91.1,
+    "n": 2,
+    "p50": 40.7,
+    "p90": 91.1
+   },
+   "main": "6d151ac69409",
+   "main_green": "6d151ac69409",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "operator": {
+   "lag_minutes": {
+    "max": 98.7,
+    "n": 1,
+    "p50": 98.7,
+    "p90": 98.7
+   },
+   "main": "f1c787060c50",
+   "main_green": "f1c787060c50",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "people": {
+   "lag_minutes": {
+    "max": 135.8,
+    "n": 2,
+    "p50": 126.6,
+    "p90": 135.8
+   },
+   "main": "ea801df6af33",
+   "main_green": "ea801df6af33",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "pigeon": {
+   "lag_minutes": {
+    "max": 98.6,
+    "n": 2,
+    "p50": 93.8,
+    "p90": 98.6
+   },
+   "main": "a8c4b276a3b1",
+   "main_green": "a8c4b276a3b1",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "redo": {
+   "lag_minutes": {
+    "max": 94.5,
+    "n": 3,
+    "p50": 74.2,
+    "p90": 94.5
+   },
+   "main": "136aaa44d5b4",
+   "main_green": "e71d0703eef5",
+   "merges": 3,
+   "oldest_unchecked_minutes": 4.7,
+   "unchecked": 1
+  },
+  "registry": {
+   "lag_minutes": null,
+   "main": null,
+   "main_green": "026e6dd082bb",
+   "merges": 0,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "skipper": {
+   "lag_minutes": {
+    "max": 98.1,
+    "n": 1,
+    "p50": 98.1,
+    "p90": 98.1
+   },
+   "main": "65f84cc364aa",
+   "main_green": "65f84cc364aa",
+   "merges": 1,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "stratum": {
+   "lag_minutes": {
+    "max": 275.4,
+    "n": 5,
+    "p50": 105,
+    "p90": 275.4
+   },
+   "main": "849057b271e9",
+   "main_green": "89409e66b1c8",
+   "merges": 5,
+   "oldest_unchecked_minutes": 0.9,
+   "unchecked": 1
+  },
+  "tacplus": {
+   "lag_minutes": {
+    "max": 417.7,
+    "n": 20,
+    "p50": 24,
+    "p90": 208.9
+   },
+   "main": "90624c1b3f31",
+   "main_green": "a59575829b0b",
+   "merges": 20,
+   "oldest_unchecked_minutes": 68.1,
+   "unchecked": 3
+  },
+  "tenantecho": {
+   "lag_minutes": {
+    "max": 92,
+    "n": 2,
+    "p50": 84.5,
+    "p90": 92
+   },
+   "main": "7de8e776dd7a",
+   "main_green": "7de8e776dd7a",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  },
+  "website": {
+   "lag_minutes": {
+    "max": 137.3,
+    "n": 2,
+    "p50": 53.5,
+    "p90": 137.3
+   },
+   "main": "62df485e393c",
+   "main_green": "62df485e393c",
+   "merges": 2,
+   "oldest_unchecked_minutes": null,
+   "unchecked": 0
+  }
+ },
+ "concurrency": {
+  "hours": 23.31,
+  "passes": 404,
+  "reports": {
+   "max": 0,
+   "mean": 0.0
+  },
+  "repos": {
+   "admiral": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "12": 0.19
+    },
+    "waiting_hours": 0.19
+   },
+   "blobstore": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "2": 0.08,
+     "25": 0.23,
+     "27": 0.26
+    },
+    "waiting_hours": 0.57
+   },
+   "cloud": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "110": 1.29,
+     "121": 1.54,
+     "126": 0.07,
+     "134": 0.17,
+     "139": 0.26,
+     "140": 0.25,
+     "143": 0.41,
+     "145": 0.27,
+     "148": 0.29
+    },
+    "waiting_hours": 4.55
+   },
+   "cluster": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "60": 0.29,
+     "61": 0.06,
+     "83": 0.05,
+     "87": 0.57,
+     "88": 0.49,
+     "92": 0.26
+    },
+    "waiting_hours": 1.71
+   },
+   "coop": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "20": 0.17,
+     "25": 0.07,
+     "7": 0.21
+    },
+    "waiting_hours": 0.45
+   },
+   "deploymentproxy": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "29": 0.07,
+     "41": 0.46,
+     "46": 0.14,
+     "48": 0.12,
+     "51": 0.1,
+     "54": 0.1,
+     "55": 0.1
+    },
+    "waiting_hours": 1.1
+   },
+   "doppelganger": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "25": 0.1
+    },
+    "waiting_hours": 0.1
+   },
+   "eventbus": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "3": 0.12,
+     "38": 0.1,
+     "42": 0.2,
+     "43": 0.14,
+     "50": 0.16,
+     "53": 0.11
+    },
+    "waiting_hours": 0.84
+   },
+   "fleet-dev": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "34": 0.24,
+     "35": 0.14,
+     "39": 0.05
+    },
+    "waiting_hours": 0.43
+   },
+   "fleet-seatrials": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "111": 0.32,
+     "112": 0.19,
+     "113": 0.27,
+     "73": 0.21,
+     "78": 0.17,
+     "93": 0.19
+    },
+    "waiting_hours": 1.36
+   },
+   "fleetbox": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "11": 0.14,
+     "15": 0.15,
+     "2": 0.15
+    },
+    "waiting_hours": 0.44
+   },
+   "gateway": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "36": 0.17,
+     "68": 0.19,
+     "85": 0.16,
+     "86": 0.16,
+     "88": 0.07,
+     "89": 0.07
+    },
+    "waiting_hours": 0.82
+   },
+   "kernel": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "103": 0.11,
+     "105": 0.19,
+     "26": 0.14,
+     "85": 0.14,
+     "89": 0.08,
+     "93": 0.12,
+     "94": 0.23,
+     "95": 0.23,
+     "96": 0.19
+    },
+    "waiting_hours": 1.42
+   },
+   "launcher": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "18": 0.25
+    },
+    "waiting_hours": 0.25
+   },
+   "llmproxy": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "104": 0.07,
+     "18": 0.21,
+     "34": 0.05,
+     "35": 0.05,
+     "36": 0.05,
+     "37": 0.05,
+     "38": 0.05,
+     "39": 0.05,
+     "40": 0.05,
+     "41": 0.05,
+     "42": 0.05,
+     "43": 0.05,
+     "44": 0.05,
+     "45": 0.05,
+     "46": 0.05,
+     "47": 0.05,
+     "48": 0.05,
+     "49": 0.05,
+     "50": 0.05,
+     "51": 0.05,
+     "52": 0.05,
+     "53": 0.05,
+     "54": 0.05,
+     "55": 0.05,
+     "56": 0.36,
+     "58": 0.06,
+     "60": 0.36,
+     "85": 0.17,
+     "86": 0.35,
+     "89": 0.17,
+     "93": 0.25,
+     "96": 0.17,
+     "97": 0.22,
+     "98": 0.17,
+     "99": 0.17
+    },
+    "waiting_hours": 3.82
+   },
+   "looper": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "15": 0.08,
+     "17": 0.1,
+     "172": 0.15,
+     "18": 0.08,
+     "236": 0.15,
+     "270": 0.7,
+     "273": 1.14,
+     "277": 1.14,
+     "292": 0.1,
+     "307": 0.15,
+     "310": 0.35,
+     "315": 0.39,
+     "317": 0.43,
+     "319": 0.52,
+     "328": 0.05,
+     "331": 0.26,
+     "339": 0.18,
+     "340": 0.18,
+     "342": 0.17,
+     "344": 0.31,
+     "348": 0.2,
+     "350": 0.22,
+     "353": 0.21
+    },
+    "waiting_hours": 7.26
+   },
+   "mailbox": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "12": 0.14,
+     "15": 0.05,
+     "2": 0.08,
+     "25": 0.1
+    },
+    "waiting_hours": 0.36
+   },
+   "messaging": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "2": 0.08,
+     "25": 0.14
+    },
+    "waiting_hours": 0.21
+   },
+   "oauth": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "15": 0.14,
+     "22": 0.11,
+     "23": 0.15,
+     "25": 0.11,
+     "26": 0.18,
+     "27": 0.05,
+     "39": 0.31
+    },
+    "waiting_hours": 1.05
+   },
+   "onscreen": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "13": 0.05,
+     "14": 0.19,
+     "15": 0.07
+    },
+    "waiting_hours": 0.31
+   },
+   "opa": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "21": 0.23,
+     "23": 0.25
+    },
+    "waiting_hours": 0.49
+   },
+   "operator": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "59": 0.04,
+     "6": 0.14,
+     "67": 0.04,
+     "69": 0.21,
+     "70": 0.08
+    },
+    "waiting_hours": 0.52
+   },
+   "people": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "13": 0.12,
+     "2": 0.08
+    },
+    "waiting_hours": 0.19
+   },
+   "pigeon": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "18": 0.14
+    },
+    "waiting_hours": 0.14
+   },
+   "redo": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "16": 0.23,
+     "21": 0.28
+    },
+    "waiting_hours": 0.51
+   },
+   "skipper": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "10": 0.25
+    },
+    "waiting_hours": 0.25
+   },
+   "stratum": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "29": 0.14,
+     "3": 0.22,
+     "45": 0.1,
+     "56": 0.16,
+     "57": 0.14,
+     "60": 0.16,
+     "61": 0.32,
+     "62": 0.2,
+     "65": 0.1,
+     "69": 0.29,
+     "71": 0.11
+    },
+    "waiting_hours": 1.95
+   },
+   "tacplus": {
+    "backlog": {
+     "max": 1,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "1019": 0.35,
+     "1052": 0.26,
+     "1059": 0.16,
+     "1060": 0.09,
+     "1061": 0.21,
+     "1062": 0.15,
+     "1064": 0.15,
+     "1065": 0.86,
+     "1072": 0.33,
+     "1073": 0.05,
+     "1076": 0.1,
+     "1077": 0.1,
+     "1078": 0.1,
+     "1081": 0.05,
+     "1082": 0.05,
+     "1083": 0.05,
+     "1086": 0.12,
+     "1087": 0.12,
+     "1088": 0.12,
+     "1089": 0.12,
+     "1099": 0.07,
+     "1100": 0.12,
+     "1101": 0.07,
+     "1102": 0.07,
+     "1103": 0.07,
+     "1109": 0.22,
+     "1111": 0.1,
+     "1112": 0.1,
+     "1113": 0.12,
+     "1114": 0.05,
+     "1115": 0.05,
+     "1116": 0.05,
+     "1117": 0.05,
+     "1118": 0.05,
+     "1128": 0.07,
+     "1129": 0.07,
+     "1130": 0.07,
+     "1131": 0.07,
+     "1136": 0.1,
+     "1137": 0.05,
+     "1138": 0.05,
+     "1139": 0.05,
+     "1140": 0.05,
+     "1141": 0.05,
+     "1151": 0.26,
+     "1154": 0.18,
+     "1156": 0.06,
+     "1161": 0.05,
+     "1163": 0.05,
+     "1176": 0.14,
+     "1178": 0.11,
+     "1183": 0.11,
+     "1185": 0.05,
+     "1191": 0.06,
+     "1194": 0.06,
+     "194": 0.08,
+     "206": 0.63,
+     "223": 0.25,
+     "259": 0.05,
+     "315": 0.2,
+     "323": 0.39,
+     "830": 0.25,
+     "950": 0.05,
+     "954": 0.41,
+     "969": 0.17,
+     "979": 0.25
+    },
+    "waiting_hours": 9.21
+   },
+   "tenantecho": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "15": 0.1,
+     "19": 0.12,
+     "21": 0.1
+    },
+    "waiting_hours": 0.33
+   },
+   "website": {
+    "backlog": {
+     "max": 0,
+     "p90": 0
+    },
+    "pool": null,
+    "reports": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "running": {
+     "max": 0,
+     "mean": 0.0
+    },
+    "waiting": {
+     "12": 0.19,
+     "14": 0.07
+    },
+    "waiting_hours": 0.26
+   }
+  },
+  "running": {
+   "max": 0,
+   "mean": 0.0
+  },
+  "waiting_hours": 41.08
+ },
+ "control": {
+  "looper-kick": {
+   "jobs": 24,
+   "longest": {
+    "minutes": 4.5,
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18533580147"
+   },
+   "queue_minutes": {
+    "max": 4.5,
+    "n": 24,
+    "p50": 0.1,
+    "p90": 3.1
+   },
+   "unstarted": 0
+  },
+  "looper-plan": {
+   "jobs": 18,
+   "longest": {
+    "minutes": 0.1,
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18558491192"
+   },
+   "queue_minutes": {
+    "max": 0.1,
+    "n": 18,
+    "p50": 0,
+    "p90": 0
+   },
+   "unstarted": 0
+  }
+ },
+ "failed_jobs": [
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18513080779,
+   "job": "nightly-plan-onscreen",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18513080779"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18519662345,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18519662345"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18520926650,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18520926650"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521157917,
+   "job": "security-launcher",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521157917"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18521486324,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521486324"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521486325,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521486325"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18521486330,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521486330"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18521573379,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521573379"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521745665,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521745665"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521745666,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521745666"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521809773,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521809773"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521814684,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521814684"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_external_dependency_failure",
+   "id": 18521836203,
+   "job": "security-cloud",
+   "project": "tacplus-dev/build",
+   "reason": "runner_external_dependency_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521836203"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18522133281,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18522133281"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18522545347,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18522545347"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18522691857,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18522691857"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18523087106,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18523087106"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18523274214,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18523274214"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18523274219,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18523274219"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18523654153,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18523654153"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18524044513,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18524044513"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18524545289,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18524545289"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18524761958,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18524761958"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18525124327,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18525124327"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18525326479,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18525326479"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18525326484,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18525326484"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18525614851,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18525614851"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18526074995,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18526074995"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18526170567,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18526170567"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18526614963,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18526614963"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18526719472,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18526719472"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18527236432,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18527236432"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18527236437,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18527236437"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18527495402,
+   "job": "security-fleet-dev",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18527495402"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18528121138,
+   "job": "security-fleet-dev",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18528121138"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18528147394,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18528147394"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18528699219,
+   "job": "security-fleet-dev",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18528699219"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18528726766,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18528726766"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18529262319,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18529262319"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18529262320,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18529262320"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18529334492,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18529334492"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18529334493,
+   "job": "verify-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18529334493"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18529334497,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18529334497"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18530253107,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18530253107"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18530873064,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18530873064"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18531566132,
+   "job": "security-mailbox",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18531566132"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18531918067,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18531918067"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18532472329,
+   "job": "security-mailbox",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18532472329"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18532599954,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18532599954"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18533158924,
+   "job": "security-mailbox",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18533158924"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18533482071,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18533482071"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18533482076,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18533482076"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18533853184,
+   "job": "security-messaging",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18533853184"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18534320962,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18534320962"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18534595750,
+   "job": "security-messaging",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18534595750"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18534762957,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18534762957"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18534962820,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18534962820"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18535233227,
+   "job": "security-messaging",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535233227"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18535629496,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535629496"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18535629497,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535629497"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18535629504,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535629504"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18535862895,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535862895"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18535862896,
+   "job": "security-pigeon",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535862896"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18535998934,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535998934"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18536448661,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18536448661"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18536530493,
+   "job": "security-pigeon",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18536530493"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537083442,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537083442"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537159328,
+   "job": "security-pigeon",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537159328"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537452096,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537452096"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537452479,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537452479"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537574899,
+   "job": "security-messaging",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537574899"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537580327,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537580327"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537580328,
+   "job": "security-oauth",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537580328"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537729261,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537729261"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537729262,
+   "job": "security-redo",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537729262"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537795458,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537795458"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537820020,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537820020"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537867827,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537867827"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18537873672,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537873672"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18537873673,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537873673"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18537873678,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537873678"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18538376092,
+   "job": "security-redo",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18538376092"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18538804016,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18538804016"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18538806319,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18538806319"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18538989480,
+   "job": "security-redo",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18538989480"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18539307711,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18539307711"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18539479548,
+   "job": "security-registry",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18539479548"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18539836894,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18539836894"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18539836895,
+   "job": "verify-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18539836895"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18539836899,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18539836899"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18540058852,
+   "job": "security-registry",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18540058852"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18540528861,
+   "job": "security-registry",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18540528861"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18540991879,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18540991879"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18540991880,
+   "job": "security-skipper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18540991880"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18541460479,
+   "job": "security-skipper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18541460479"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18541907743,
+   "job": "security-skipper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18541907743"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18542360822,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18542360822"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18542360823,
+   "job": "security-admiral",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18542360823"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18542933193,
+   "job": "security-admiral",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18542933193"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18543354948,
+   "job": "security-admiral",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18543354948"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18543447800,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18543447800"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18543775638,
+   "job": "security-chaos",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18543775638"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18543882157,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18543882157"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18544358234,
+   "job": "security-chaos",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544358234"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18544529952,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544529952"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18544529954,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544529954"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18544529960,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544529960"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18544825738,
+   "job": "security-chaos",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544825738"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18545255338,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18545255338"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18545255339,
+   "job": "security-blobstore",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18545255339"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18545265283,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18545265283"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18545716617,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18545716617"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18545829594,
+   "job": "security-blobstore",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18545829594"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18546230897,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546230897"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18546230898,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546230898"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18546230903,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546230903"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18546241292,
+   "job": "security-blobstore",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546241292"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18546630100,
+   "job": "security-cloud",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546630100"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18546644286,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546644286"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18547022006,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547022006"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18547395513,
+   "job": "security-cloud",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547395513"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18547441861,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547441861"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18547441862,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547441862"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18547441867,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547441867"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18547778566,
+   "job": "security-cloud",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547778566"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18547883321,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547883321"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18548184275,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548184275"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18548184276,
+   "job": "security-cluster",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548184276"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18548273566,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548273566"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18548432930,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548432930"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18548566552,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548566552"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18548749755,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548749755"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18548749756,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548749756"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18548749761,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18548749761"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18549204416,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549204416"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18549358510,
+   "job": "security-cluster",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549358510"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_configuration_error",
+   "id": 18549393216,
+   "job": "security-coop",
+   "project": "tacplus-dev/build",
+   "reason": "runner_configuration_error",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549393216"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18549688717,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549688717"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18549855525,
+   "job": "security-cluster",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549855525"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18549949495,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549949495"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18550003369,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550003369"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550003370,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550003370"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_configuration_error",
+   "id": 18550003371,
+   "job": "verify-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_configuration_error",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550003371"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18550003375,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550003375"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18550125419,
+   "job": "security-tenantecho",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550125419"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550130369,
+   "job": "security-deploymentproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550130369"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550489086,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550489086"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550573336,
+   "job": "security-deploymentproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550573336"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550778733,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550778733"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18550868171,
+   "job": "security-deploymentproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550868171"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_external_dependency_failure",
+   "id": 18550977778,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_external_dependency_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550977778"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_configuration_error",
+   "id": 18551075300,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_configuration_error",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551075300"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551075310,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551075310"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18551075311,
+   "job": "verify-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551075311"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18551075315,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551075315"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18551127348,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551127348"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551127349,
+   "job": "security-doppelganger",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551127349"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551357876,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551357876"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551429524,
+   "job": "security-doppelganger",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551429524"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551642442,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551642442"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551679402,
+   "job": "security-doppelganger",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551679402"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_external_dependency_failure",
+   "id": 18551704661,
+   "job": "security-cloud",
+   "project": "tacplus-dev/build",
+   "reason": "runner_external_dependency_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551704661"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18551937039,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551937039"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18551937040,
+   "job": "security-fleet-seatrials",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551937040"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18552018080,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552018080"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552018081,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552018081"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18552018086,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552018086"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552197041,
+   "job": "security-fleet-seatrials",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552197041"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552284631,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552284631"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18552361432,
+   "job": "security-tenantecho",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552361432"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552487564,
+   "job": "security-fleet-seatrials",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552487564"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552581091,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552581091"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552724628,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552724628"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552724629,
+   "job": "security-looper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552724629"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18552938374,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552938374"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18552938375,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552938375"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18552938380,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552938380"
+  },
+  {
+   "before_ready": true,
+   "class": "other:data_integrity_failure",
+   "id": 18553182381,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "data_integrity_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553182381"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18553230086,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553230086"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18553231715,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553231715"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18553466850,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553466850"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18553813863,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553813863"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18553813864,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553813864"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18553813869,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18553813869"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554039848,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554039848"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554241039,
+   "job": "security-kernel",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554241039"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554252224,
+   "job": "security-looper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554252224"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554523287,
+   "job": "security-looper",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554523287"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554558475,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554558475"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18554558480,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554558480"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18554749316,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554749316"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554749317,
+   "job": "security-oauth",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554749317"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554806000,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554806000"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18554967011,
+   "job": "security-oauth",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554967011"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555020364,
+   "job": "security-llmproxy",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555020364"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555169133,
+   "job": "security-oauth",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555169133"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18555391647,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555391647"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555391648,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555391648"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18555391653,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555391653"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18555453905,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555453905"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555453906,
+   "job": "security-opa",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555453906"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555652248,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555652248"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555682633,
+   "job": "security-opa",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555682633"
+  },
+  {
+   "before_ready": false,
+   "class": "other:runner_external_dependency_failure",
+   "id": 18555832379,
+   "job": "security-oauth",
+   "project": "tacplus-dev/build",
+   "reason": "runner_external_dependency_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555832379"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555891113,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555891113"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18555923419,
+   "job": "security-opa",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555923419"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18556137622,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556137622"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18556137623,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556137623"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18556153137,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556153137"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18556153138,
+   "job": "verify-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556153138"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18556153142,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556153142"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18556448673,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556448673"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18556698116,
+   "job": "security-operator",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556698116"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18556959585,
+   "job": "security-people",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556959585"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557237325,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557237325"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557295270,
+   "job": "security-people",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557295270"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557568209,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557568209"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18557596350,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557596350"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557622451,
+   "job": "security-people",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557622451"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18557891282,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557891282"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557891283,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557891283"
+  },
+  {
+   "before_ready": true,
+   "class": "runner_system_failure",
+   "id": 18557891285,
+   "job": "verify-report",
+   "project": "tacplus-dev/build",
+   "reason": "scheduler_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557891285"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18557891288,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557891288"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557934166,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557934166"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18557934167,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557934167"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18558057049,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558057049"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18558331424,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558331424"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18558415777,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558415777"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18558727654,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558727654"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18558850627,
+   "job": "security-stratum",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558850627"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18559160209,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559160209"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18559160210,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559160210"
+  },
+  {
+   "before_ready": false,
+   "class": "script_failure",
+   "id": 18559160215,
+   "job": "release-report",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559160215"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18559276226,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559276226"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18559276227,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559276227"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18559666347,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18559666347"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18560128630,
+   "job": "security-eventbus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18560128630"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18560377265,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18560377265"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18560573697,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18560573697"
+  },
+  {
+   "before_ready": false,
+   "class": "gate_failure",
+   "id": 18560676287,
+   "job": "gates",
+   "project": "tacplus-dev/build",
+   "reason": "script_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18560676287"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18560676288,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18560676288"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18561214206,
+   "job": "security-gateway",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18561214206"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18561225996,
+   "job": "security-tacplus",
+   "project": "tacplus-dev/build",
+   "reason": "runner_system_failure",
+   "recovered": false,
+   "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18561225996"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521025436,
+   "job": "looper-scan-cloud",
+   "project": "tacplus-dev/looper",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025436"
+  },
+  {
+   "before_ready": false,
+   "class": "runner_system_failure",
+   "id": 18521025463,
+   "job": "looper-scan-doppelganger",
+   "project": "tacplus-dev/looper",
+   "reason": "runner_system_failure",
+   "recovered": true,
+   "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025463"
+  }
+ ],
+ "high_model": {
+  "model": "claude-fable-5-1",
+  "over": true,
+  "runs": 1,
+  "threshold_pct": 25,
+  "tokens": 5971524,
+  "tokens_pct": 25.1
+ },
+ "image": {
+  "current": false,
+  "digest": "sha256:e9fb1436e7c2259c45b9651cc99e3915f4254a69d9c74cdc812bbcbc6dcfee39",
+  "head_digest": null,
+  "latest_run": {
+   "conclusion": null,
+   "id": 46853584981,
+   "sha": "200a3d2b34f2",
+   "status": "in_progress",
+   "url": "https://github.com/tacplus-dev/looper/actions/runs/46853584981"
+  },
+  "main": "200a3d2b34f23eeece069e1a45ba308f14a4df1e",
+  "missing": [
+   {
+    "date": "2026-12-02T09:41:43Z",
+    "sha": "200a3d2b34f2",
+    "title": "HISTORY.md and the planning files: the nightly's (looper#273)"
+   }
+  ],
+  "ref": "ghcr.io/tacplus-dev/looper:main",
+  "revision": "bce064e536aa97ff11fb428a3a787d3bba4421c9"
+ },
+ "items": [
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/llmproxy/actions/runs/46695013455"
+   ],
+   "key": "actions/llmproxy/release",
+   "over": false,
+   "recovered": false,
+   "summary": "GitHub Actions llmproxy/release: 1 of 2 runs failed; still red: v0.2.6"
+  },
+  {
+   "count": 7,
+   "evidence": [
+    "https://github.com/tacplus-dev/looper/actions/runs/46678446811",
+    "https://github.com/tacplus-dev/looper/actions/runs/46726366278",
+    "https://github.com/tacplus-dev/looper/actions/runs/46730409801",
+    "https://github.com/tacplus-dev/looper/actions/runs/46748610805",
+    "https://github.com/tacplus-dev/looper/actions/runs/46752721549"
+   ],
+   "key": "actions/looper/image",
+   "over": true,
+   "recovered": true,
+   "summary": "GitHub Actions looper/image: 7 of 24 runs failed, a later run on the same ref succeeded"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/actions/runs/46821875510"
+   ],
+   "key": "actions/tacplus/Nightly security",
+   "over": false,
+   "recovered": false,
+   "summary": "GitHub Actions tacplus/Nightly security: 1 of 1 runs failed; still red: main"
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/pull/1195",
+    "https://github.com/tacplus-dev/tacplus/pull/1206",
+    "https://github.com/tacplus-dev/tacplus/pull/1207"
+   ],
+   "key": "backports/tacplus",
+   "over": false,
+   "recovered": false,
+   "summary": "tacplus: 3 backport pull requests ready to merge (green, CLEAN, the main issue closed), the oldest #1195 (release/2.6) 0.1 days old"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/registry/pull/6"
+   ],
+   "key": "blocker-pr/registry/6",
+   "over": true,
+   "recovered": false,
+   "summary": "registry#6: a pull request against main, open 30.5 days, blocks 1 approved issue (chaos#1): register chaos-controller and chaos-wedge: tacplus's chaos system"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/admiral/commits/main"
+   ],
+   "key": "check-lag/admiral",
+   "over": true,
+   "recovered": false,
+   "summary": "admiral: the rolling check's lag p90 92.9 min over 1 merge (p50 92.9, max 92.9; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.05
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/blobstore/commits/main"
+   ],
+   "key": "check-lag/blobstore",
+   "over": true,
+   "recovered": false,
+   "summary": "blobstore: the rolling check's lag p90 90.3 min over 3 merges (p50 89.2, max 90.3; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.87
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/chaos/commits/main"
+   ],
+   "key": "check-lag/chaos",
+   "over": true,
+   "recovered": false,
+   "summary": "chaos: the rolling check's lag p90 94.3 min over 1 merge (p50 94.3, max 94.3; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.07
+  },
+  {
+   "count": 14,
+   "evidence": [
+    "https://github.com/tacplus-dev/cloud/commits/main"
+   ],
+   "key": "check-lag/cloud",
+   "over": true,
+   "recovered": false,
+   "summary": "cloud: the rolling check's lag p90 150.7 min over 14 merges (p50 83.4, max 152.7; threshold 30 min), 2 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 12.67
+  },
+  {
+   "count": 5,
+   "evidence": [
+    "https://github.com/tacplus-dev/cluster/commits/main"
+   ],
+   "key": "check-lag/cluster",
+   "over": true,
+   "recovered": false,
+   "summary": "cluster: the rolling check's lag p90 190.9 min over 5 merges (p50 164.3, max 190.9; threshold 30 min), 2 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 8.52
+  },
+  {
+   "count": 4,
+   "evidence": [
+    "https://github.com/tacplus-dev/coop/commits/main"
+   ],
+   "key": "check-lag/coop",
+   "over": true,
+   "recovered": false,
+   "summary": "coop: the rolling check's lag p90 93.7 min over 4 merges (p50 74.8, max 93.7; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 3.19
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/deploymentproxy/commits/main"
+   ],
+   "key": "check-lag/deploymentproxy",
+   "over": true,
+   "recovered": false,
+   "summary": "deploymentproxy: the rolling check's lag p90 104 min over 3 merges (p50 57.3, max 104; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 1.69
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/doppelganger/commits/main"
+   ],
+   "key": "check-lag/doppelganger",
+   "over": true,
+   "recovered": false,
+   "summary": "doppelganger: the rolling check's lag p90 88.2 min over 1 merge (p50 88.2, max 88.2; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 0.97
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/eventbus/commits/main"
+   ],
+   "key": "check-lag/eventbus",
+   "over": true,
+   "recovered": false,
+   "summary": "eventbus: the rolling check's lag p90 158.5 min over 1 merge (p50 158.5, max 158.5; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.14
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/fleet-dev/commits/main"
+   ],
+   "key": "check-lag/fleet-dev",
+   "over": true,
+   "recovered": false,
+   "summary": "fleet-dev: the rolling check's lag p90 135.1 min over 3 merges (p50 57.9, max 135.1; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 2.22
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/fleet-seatrials/commits/main"
+   ],
+   "key": "check-lag/fleet-seatrials",
+   "over": true,
+   "recovered": false,
+   "summary": "fleet-seatrials: the rolling check's lag p90 108 min over 3 merges (p50 102.8, max 108; threshold 30 min), 2 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 2.51
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/fleetbox/commits/main"
+   ],
+   "key": "check-lag/fleetbox",
+   "over": true,
+   "recovered": false,
+   "summary": "fleetbox: the rolling check's lag p90 139.9 min over 3 merges (p50 57.4, max 139.9; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 2.29
+  },
+  {
+   "count": 5,
+   "evidence": [
+    "https://github.com/tacplus-dev/gateway/commits/main"
+   ],
+   "key": "check-lag/gateway",
+   "over": true,
+   "recovered": false,
+   "summary": "gateway: the rolling check's lag p90 244.2 min over 5 merges (p50 69.2, max 244.2; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 5.13
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/kernel/commits/main"
+   ],
+   "key": "check-lag/kernel",
+   "over": true,
+   "recovered": false,
+   "summary": "kernel: the rolling check's lag p90 275.5 min over 3 merges (p50 202.1, max 275.5; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 8.04
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/launcher/commits/main"
+   ],
+   "key": "check-lag/launcher",
+   "over": true,
+   "recovered": false,
+   "summary": "launcher: the rolling check's lag p90 126.2 min over 2 merges (p50 103.7, max 126.2; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.83
+  },
+  {
+   "count": 5,
+   "evidence": [
+    "https://github.com/tacplus-dev/llmproxy/commits/main"
+   ],
+   "key": "check-lag/llmproxy",
+   "over": true,
+   "recovered": false,
+   "summary": "llmproxy: the rolling check's lag p90 72.6 min over 5 merges (p50 69.8, max 72.6; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 2.08
+  },
+  {
+   "count": 24,
+   "evidence": [
+    "https://github.com/tacplus-dev/looper/commits/main"
+   ],
+   "key": "check-lag/looper",
+   "over": true,
+   "recovered": false,
+   "summary": "looper: the rolling check's lag p90 154.2 min over 24 merges (p50 103.6, max 183.2; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 31.25
+  },
+  {
+   "count": 6,
+   "evidence": [
+    "https://github.com/tacplus-dev/oauth/commits/main"
+   ],
+   "key": "check-lag/oauth",
+   "over": true,
+   "recovered": false,
+   "summary": "oauth: the rolling check's lag p90 92.9 min over 6 merges (p50 5.1, max 92.9; threshold 30 min), 3 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 2.01
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/onscreen/commits/main"
+   ],
+   "key": "check-lag/onscreen",
+   "over": true,
+   "recovered": false,
+   "summary": "onscreen: the rolling check's lag p90 138.1 min over 2 merges (p50 97.6, max 138.1; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.93
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/opa/commits/main"
+   ],
+   "key": "check-lag/opa",
+   "over": true,
+   "recovered": false,
+   "summary": "opa: the rolling check's lag p90 91.1 min over 2 merges (p50 40.7, max 91.1; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.2
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/operator/commits/main"
+   ],
+   "key": "check-lag/operator",
+   "over": true,
+   "recovered": false,
+   "summary": "operator: the rolling check's lag p90 98.7 min over 1 merge (p50 98.7, max 98.7; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.15
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/people/commits/main"
+   ],
+   "key": "check-lag/people",
+   "over": true,
+   "recovered": false,
+   "summary": "people: the rolling check's lag p90 135.8 min over 2 merges (p50 126.6, max 135.8; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 3.37
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/pigeon/commits/main"
+   ],
+   "key": "check-lag/pigeon",
+   "over": true,
+   "recovered": false,
+   "summary": "pigeon: the rolling check's lag p90 98.6 min over 2 merges (p50 93.8, max 98.6; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.21
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://github.com/tacplus-dev/redo/commits/main"
+   ],
+   "key": "check-lag/redo",
+   "over": true,
+   "recovered": false,
+   "summary": "redo: the rolling check's lag p90 94.5 min over 3 merges (p50 74.2, max 94.5; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 1.81
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/skipper/commits/main"
+   ],
+   "key": "check-lag/skipper",
+   "over": true,
+   "recovered": false,
+   "summary": "skipper: the rolling check's lag p90 98.1 min over 1 merge (p50 98.1, max 98.1; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.14
+  },
+  {
+   "count": 5,
+   "evidence": [
+    "https://github.com/tacplus-dev/stratum/commits/main"
+   ],
+   "key": "check-lag/stratum",
+   "over": true,
+   "recovered": false,
+   "summary": "stratum: the rolling check's lag p90 275.4 min over 5 merges (p50 105, max 275.4; threshold 30 min), 1 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 10.27
+  },
+  {
+   "count": 20,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/commits/main"
+   ],
+   "key": "check-lag/tacplus",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus: the rolling check's lag p90 208.9 min over 20 merges (p50 24, max 417.7; threshold 30 min), 3 unchecked at the window's end: the merger's gate closes past its bound",
+   "wait_hours": 18.91
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/tenantecho/commits/main"
+   ],
+   "key": "check-lag/tenantecho",
+   "over": true,
+   "recovered": false,
+   "summary": "tenantecho: the rolling check's lag p90 92 min over 2 merges (p50 84.5, max 92; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 1.94
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://github.com/tacplus-dev/website/commits/main"
+   ],
+   "key": "check-lag/website",
+   "over": true,
+   "recovered": false,
+   "summary": "website: the rolling check's lag p90 137.3 min over 2 merges (p50 53.5, max 137.3; threshold 30 min): the merger's gate closes past its bound",
+   "wait_hours": 2.18
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "disk/tacplus-dev in-cluster control runner (cluster dev, namespace ci; tacplus-dev/cluster#6)",
+   "over": true,
+   "recovered": false,
+   "summary": "runner tacplus-dev in-cluster control runner (cluster dev, namespace ci; tacplus-dev/cluster#6): disk 85% used at a job's end (threshold 85%)"
+  },
+  {
+   "count": 45,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521486324",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521573379",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18529334493",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18534762957",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18535629496"
+   ],
+   "key": "failures/tacplus-dev/build/gate_failure",
+   "over": true,
+   "recovered": false,
+   "summary": "gitlab.com/tacplus-dev/build: 45 jobs failed with gate_failure, 0 recovered on retry",
+   "wait_hours": 4.91
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18553182381"
+   ],
+   "key": "failures/tacplus-dev/build/other:data_integrity_failure",
+   "over": false,
+   "recovered": true,
+   "summary": "gitlab.com/tacplus-dev/build: 1 job failed with other:data_integrity_failure, 1 recovered on retry",
+   "wait_hours": 0
+  },
+  {
+   "count": 3,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18549393216",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18550003371",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18551075300"
+   ],
+   "key": "failures/tacplus-dev/build/other:runner_configuration_error",
+   "over": true,
+   "recovered": false,
+   "summary": "gitlab.com/tacplus-dev/build: 3 jobs failed with other:runner_configuration_error, 0 recovered on retry",
+   "wait_hours": 0.06
+  },
+  {
+   "count": 4,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521836203",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18550977778",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18551704661",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18555832379"
+   ],
+   "key": "failures/tacplus-dev/build/other:runner_external_dependency_failure",
+   "over": true,
+   "recovered": true,
+   "summary": "gitlab.com/tacplus-dev/build: 4 jobs failed with other:runner_external_dependency_failure, 4 recovered on retry",
+   "wait_hours": 0.1
+  },
+  {
+   "count": 166,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18513080779",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18520926650",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521157917",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521486325",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521745665"
+   ],
+   "key": "failures/tacplus-dev/build/runner_system_failure",
+   "over": true,
+   "recovered": false,
+   "summary": "gitlab.com/tacplus-dev/build: 166 jobs failed with runner_system_failure, 5 recovered on retry",
+   "wait_hours": 39.55
+  },
+  {
+   "count": 24,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18519662345",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18521486330",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18523274219",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18525326484",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18527236437"
+   ],
+   "key": "failures/tacplus-dev/build/script_failure",
+   "over": true,
+   "recovered": false,
+   "summary": "gitlab.com/tacplus-dev/build: 24 jobs failed with script_failure, 0 recovered on retry",
+   "wait_hours": 0.63
+  },
+  {
+   "count": 2,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025436",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025463"
+   ],
+   "key": "failures/tacplus-dev/looper/runner_system_failure",
+   "over": false,
+   "recovered": true,
+   "summary": "gitlab.com/tacplus-dev/looper: 2 jobs failed with runner_system_failure, 2 recovered on retry",
+   "wait_hours": 0.18
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/looper/actions/runs/46853584981"
+   ],
+   "key": "image/tacplus-dev/looper",
+   "over": false,
+   "parallel": "an image build that is not cancelled by newer pushes, or one per push",
+   "recovered": false,
+   "summary": "ghcr.io/tacplus-dev/looper:main is at bce064e536aa, main at 200a3d2b34f2: 1 commit of main not in it, the oldest 0 h old; the latest image run: in_progress at 200a3d2b34f2",
+   "wait_hours": 0
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/deploymentproxy/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/deploymentproxy/release/0.2",
+   "over": true,
+   "recovered": false,
+   "summary": "deploymentproxy release/0.2: no ci.yml run in 3.5 days: the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/eventbus/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/eventbus/release/0.1",
+   "over": true,
+   "recovered": false,
+   "summary": "eventbus release/0.1: no ci.yml run read (unreadable: gh exit 1: gh: Not Found (HTTP 404)): the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/gateway/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/gateway/release/0.3",
+   "over": true,
+   "recovered": false,
+   "summary": "gateway release/0.3: no ci.yml run read (unreadable: gh exit 1: gh: Not Found (HTTP 404)): the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/kernel/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/kernel/release/0.2",
+   "over": true,
+   "recovered": false,
+   "summary": "kernel release/0.2: no ci.yml run read (unreadable: gh exit 1: gh: Not Found (HTTP 404)): the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/tacplus/release/2.6",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus release/2.6: no ci.yml run in 3.9 days: the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/tacplus/release/2.7",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus release/2.7: no ci.yml run read (none): the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/actions/workflows/ci.yml"
+   ],
+   "key": "line-stale/tacplus/release/2.8",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus release/2.8: no ci.yml run read (none): the nightly dispatch did not run it"
+  },
+  {
+   "count": 1,
+   "evidence": [],
+   "key": "model_share/claude-fable-5-1",
+   "over": true,
+   "recovered": false,
+   "summary": "claude-fable-5-1, the high model, took 25.1% of the day's tokens (5,971,524 of 23,818,167; 1 of 35 runs): over the 25% of LOOPER_RECAP_HIGH_SHARE"
+  },
+  {
+   "count": 32,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18543354948",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18546241292",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18544825738",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18547778566",
+    "https://gitlab.com/tacplus-dev/build/-/jobs/18549855525"
+   ],
+   "key": "nightly/no_report",
+   "over": true,
+   "recovered": false,
+   "summary": "32 of 32 repositories' nightly published no report: admiral (security-admiral failed runner_system_failure, 3 attempts), blobstore (security-blobstore failed runner_system_failure, 3 attempts), chaos (security-chaos failed runner_system_failure, 3 attempts), cloud (security-cloud failed runner_system_failure, 3 attempts), cluster (security-cluster failed runner_system_failure, 3 attempts), coop (security-coop failed runner_system_failure, 3 attempts), deploymentproxy (security-deploymentproxy failed runner_system_failure, 3 attempts), doppelganger (security-doppelganger failed runner_system_failure, 3 attempts), eventbus (security-eventbus failed runner_system_failure, 3 attempts), fleet-dev (security-fleet-dev failed runner_system_failure, 3 attempts), fleet-seatrials (security-fleet-seatrials failed runner_system_failure, 3 attempts), fleetbox (security-fleetbox failed runner_system_failure, 3 attempts), gateway (security-gateway failed runner_system_failure, 3 attempts), kernel (security-kernel failed runner_system_failure, 3 attempts), launcher (security-launcher failed runner_system_failure, 3 attempts), llmproxy (security-llmproxy failed runner_system_failure, 3 attempts), looper (security-looper failed runner_system_failure, 3 attempts), mailbox (security-mailbox failed runner_system_failure, 3 attempts), messaging (security-messaging failed runner_system_failure, 3 attempts), oauth (security-oauth failed runner_system_failure, 3 attempts), onscreen (its nightly never ran (nightly-onscreen waiting_for_resource)), opa (security-opa failed runner_system_failure, 3 attempts), operator (security-operator failed runner_system_failure, 3 attempts), people (security-people failed runner_system_failure, 3 attempts), pigeon (security-pigeon failed runner_system_failure, 3 attempts), redo (security-redo failed runner_system_failure, 3 attempts), registry (security-registry failed runner_system_failure, 3 attempts), skipper (security-skipper failed runner_system_failure, 3 attempts), stratum (security-stratum failed runner_system_failure, 3 attempts), tacplus (security-tacplus failed runner_system_failure, 3 attempts), tenantecho (security-tenantecho created when read), website (its nightly never ran (nightly-website waiting_for_resource))"
+  },
+  {
+   "count": 42,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18520083150",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18522117300",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18524427208",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18526477269",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18527187458"
+   ],
+   "key": "requests/control",
+   "over": true,
+   "recovered": false,
+   "summary": "control pods (42): cpu requested 50m, used p50 116m, p90 155m, max 177m: the p90 over the request by more than 10%, the scheduler holding less than the pods use (threshold 5 times, margin 10%; looper-dispatch's LOOPER_REQUESTS_<kind>, the CI file's .control)"
+  },
+  {
+   "count": 33,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025438",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025440",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025443",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025444",
+    "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025445"
+   ],
+   "key": "requests/scan",
+   "over": true,
+   "recovered": false,
+   "summary": "scan pods (33): cpu requested 150m, used p50 122m, p90 190m, max 1061m: the p90 over the request by more than 10%, the scheduler holding less than the pods use; memory requested 512Mi, used p50 1542Mi, p90 2503Mi, max 3444Mi: the p90 over the request by more than 10%, the scheduler holding less than the pods use (threshold 5 times, margin 10%; looper-dispatch's LOOPER_REQUESTS_<kind>, the CI file's .control)"
+  },
+  {
+   "count": 20,
+   "evidence": [
+    "https://github.com/tacplus-dev/deploymentproxy/compare/v0.2.3...release/0.2"
+   ],
+   "key": "unreleased/deploymentproxy/release/0.2",
+   "over": true,
+   "recovered": false,
+   "summary": "deploymentproxy release/0.2: 20 commits past v0.2.3, the oldest 24.4 days: its next patch is not cut"
+  },
+  {
+   "count": 9,
+   "evidence": [
+    "https://github.com/tacplus-dev/eventbus/compare/v0.1.4...release/0.1"
+   ],
+   "key": "unreleased/eventbus/release/0.1",
+   "over": true,
+   "recovered": false,
+   "summary": "eventbus release/0.1: 9 commits past v0.1.4, the oldest 4.1 days: its next patch is not cut"
+  },
+  {
+   "count": 10,
+   "evidence": [
+    "https://github.com/tacplus-dev/gateway/compare/v0.3.1...release/0.3"
+   ],
+   "key": "unreleased/gateway/release/0.3",
+   "over": true,
+   "recovered": false,
+   "summary": "gateway release/0.3: 10 commits past v0.3.1, the oldest 3.9 days: its next patch is not cut"
+  },
+  {
+   "count": 6,
+   "evidence": [
+    "https://github.com/tacplus-dev/kernel/compare/v0.2.2...release/0.2"
+   ],
+   "key": "unreleased/kernel/release/0.2",
+   "over": true,
+   "recovered": false,
+   "summary": "kernel release/0.2: 6 commits past v0.2.2, the oldest 3 days: its next patch is not cut"
+  },
+  {
+   "count": 8,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/compare/v2.6.18...release/2.6"
+   ],
+   "key": "unreleased/tacplus/release/2.6",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus release/2.6: 8 commits past v2.6.18, the oldest 7.2 days: its next patch is not cut"
+  },
+  {
+   "count": 7,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/compare/v2.7.3...release/2.7"
+   ],
+   "key": "unreleased/tacplus/release/2.7",
+   "over": false,
+   "recovered": false,
+   "summary": "tacplus release/2.7: 7 commits past v2.7.3, the oldest 0.5 days: its next patch is not cut"
+  },
+  {
+   "count": 7,
+   "evidence": [
+    "https://github.com/tacplus-dev/tacplus/compare/v2.8.0...release/2.8"
+   ],
+   "key": "unreleased/tacplus/release/2.8",
+   "over": false,
+   "recovered": false,
+   "summary": "tacplus release/2.8: 7 commits past v2.8.0, the oldest 0.5 days: its next patch is not cut"
+  },
+  {
+   "count": 9,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/cloud",
+   "over": true,
+   "recovered": false,
+   "summary": "cloud: ready issues waited 4.55 h with no report job (#110 1.29 h, #121 1.54 h, #126 0.07 h, #134 0.17 h, #139 0.26 h, #140 0.25 h, #143 0.41 h, #145 0.27 h, #148 0.29 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 4.55
+  },
+  {
+   "count": 6,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/cluster",
+   "over": true,
+   "recovered": false,
+   "summary": "cluster: ready issues waited 1.71 h with no report job (#60 0.29 h, #61 0.06 h, #83 0.05 h, #87 0.57 h, #88 0.49 h, #92 0.26 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.71
+  },
+  {
+   "count": 7,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/deploymentproxy",
+   "over": true,
+   "recovered": false,
+   "summary": "deploymentproxy: ready issues waited 1.1 h with no report job (#29 0.07 h, #41 0.46 h, #46 0.14 h, #48 0.12 h, #51 0.1 h, #54 0.1 h, #55 0.1 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.1
+  },
+  {
+   "count": 6,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/fleet-seatrials",
+   "over": true,
+   "recovered": false,
+   "summary": "fleet-seatrials: ready issues waited 1.36 h with no report job (#73 0.21 h, #78 0.17 h, #93 0.19 h, #111 0.32 h, #112 0.19 h, #113 0.27 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.36
+  },
+  {
+   "count": 9,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/kernel",
+   "over": true,
+   "recovered": false,
+   "summary": "kernel: ready issues waited 1.42 h with no report job (#26 0.14 h, #85 0.14 h, #89 0.08 h, #93 0.12 h, #94 0.23 h, #95 0.23 h, #96 0.19 h, #103 0.11 h, #105 0.19 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.42
+  },
+  {
+   "count": 35,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/llmproxy",
+   "over": true,
+   "recovered": false,
+   "summary": "llmproxy: ready issues waited 3.82 h with no report job (#18 0.21 h, #34 0.05 h, #35 0.05 h, #36 0.05 h, #37 0.05 h, #38 0.05 h, #39 0.05 h, #40 0.05 h, #41 0.05 h, #42 0.05 h, #43 0.05 h, #44 0.05 h, #45 0.05 h, #46 0.05 h, #47 0.05 h, #48 0.05 h, #49 0.05 h, #50 0.05 h, #51 0.05 h, #52 0.05 h, #53 0.05 h, #54 0.05 h, #55 0.05 h, #56 0.36 h, #58 0.06 h, #60 0.36 h, #85 0.17 h, #86 0.35 h, #89 0.17 h, #93 0.25 h, #96 0.17 h, #97 0.22 h, #98 0.17 h, #99 0.17 h, #104 0.07 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 3.82
+  },
+  {
+   "count": 23,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/looper",
+   "over": true,
+   "recovered": false,
+   "summary": "looper: ready issues waited 7.26 h with no report job (#15 0.08 h, #17 0.1 h, #18 0.08 h, #172 0.15 h, #236 0.15 h, #270 0.7 h, #273 1.14 h, #277 1.14 h, #292 0.1 h, #307 0.15 h, #310 0.35 h, #315 0.39 h, #317 0.43 h, #319 0.52 h, #328 0.05 h, #331 0.26 h, #339 0.18 h, #340 0.18 h, #342 0.17 h, #344 0.31 h, #348 0.2 h, #350 0.22 h, #353 0.21 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 7.26
+  },
+  {
+   "count": 7,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/oauth",
+   "over": true,
+   "recovered": false,
+   "summary": "oauth: ready issues waited 1.05 h with no report job (#15 0.14 h, #22 0.11 h, #23 0.15 h, #25 0.11 h, #26 0.18 h, #27 0.05 h, #39 0.31 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.05
+  },
+  {
+   "count": 11,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/stratum",
+   "over": true,
+   "recovered": false,
+   "summary": "stratum: ready issues waited 1.95 h with no report job (#3 0.22 h, #29 0.14 h, #45 0.1 h, #56 0.16 h, #57 0.14 h, #60 0.16 h, #61 0.32 h, #62 0.2 h, #65 0.1 h, #69 0.29 h, #71 0.11 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 1.95
+  },
+  {
+   "count": 66,
+   "evidence": [
+    "https://gitlab.com/tacplus-dev/looper/-/jobs"
+   ],
+   "key": "wait/tacplus",
+   "over": true,
+   "recovered": false,
+   "summary": "tacplus: ready issues waited 9.21 h with no report job (#194 0.08 h, #206 0.63 h, #223 0.25 h, #259 0.05 h, #315 0.2 h, #323 0.39 h, #830 0.25 h, #950 0.05 h, #954 0.41 h, #969 0.17 h, #979 0.25 h, #1019 0.35 h, #1052 0.26 h, #1059 0.16 h, #1060 0.09 h, #1061 0.21 h, #1062 0.15 h, #1064 0.15 h, #1065 0.86 h, #1072 0.33 h, #1073 0.05 h, #1076 0.1 h, #1077 0.1 h, #1078 0.1 h, #1081 0.05 h, #1082 0.05 h, #1083 0.05 h, #1086 0.12 h, #1087 0.12 h, #1088 0.12 h, #1089 0.12 h, #1099 0.07 h, #1100 0.12 h, #1101 0.07 h, #1102 0.07 h, #1103 0.07 h, #1109 0.22 h, #1111 0.1 h, #1112 0.1 h, #1113 0.12 h, #1114 0.05 h, #1115 0.05 h, #1116 0.05 h, #1117 0.05 h, #1118 0.05 h, #1128 0.07 h, #1129 0.07 h, #1130 0.07 h, #1131 0.07 h, #1136 0.1 h, #1137 0.05 h, #1138 0.05 h, #1139 0.05 h, #1140 0.05 h, #1141 0.05 h, #1151 0.26 h, #1154 0.18 h, #1156 0.06 h, #1161 0.05 h, #1163 0.05 h, #1176 0.14 h, #1178 0.11 h, #1183 0.11 h, #1185 0.05 h, #1191 0.06 h, #1194 0.06 h): no cap holds them back (looper#107), so the kicker, the plan or its runner did not start them; 0 reports at once at most (mean 0.0), 0 running (mean 0.0) over the kicker's 404 passes (threshold 1 h)",
+   "wait_hours": 9.21
+  }
+ ],
+ "longest": {
+  "holds": [],
+  "lands": [],
+  "queues": [
+   {
+    "job": "looper-scan-messaging",
+    "minutes": 6.3,
+    "project": "tacplus-dev/looper",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025468"
+   },
+   {
+    "job": "looper-scan-blobstore",
+    "minutes": 6.1,
+    "project": "tacplus-dev/looper",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025467"
+   },
+   {
+    "job": "looper-scan-coop",
+    "minutes": 5.9,
+    "project": "tacplus-dev/looper",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025466"
+   },
+   {
+    "job": "looper-scan-pigeon",
+    "minutes": 5.8,
+    "project": "tacplus-dev/looper",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025465"
+   },
+   {
+    "job": "looper-scan-opa",
+    "minutes": 5.7,
+    "project": "tacplus-dev/looper",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025464"
+   }
+  ],
+  "scans": [
+   {
+    "minutes": 44.8,
+    "repo": "roadmap",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025454"
+   },
+   {
+    "minutes": 13.5,
+    "repo": "cluster",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025440"
+   },
+   {
+    "minutes": 9.6,
+    "repo": "cloud",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025436"
+   },
+   {
+    "minutes": 8.4,
+    "repo": "fleet-dev",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025452"
+   },
+   {
+    "minutes": 6.1,
+    "repo": "people",
+    "url": "https://gitlab.com/tacplus-dev/looper/-/jobs/18521025445"
+   }
+  ]
+ },
+ "loopers": {
+  "admiral": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "blobstore": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    2.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "chaos": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    1.7
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "cloud": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 2,
+   "lands": {},
+   "scan_minutes": [
+    2.4,
+    9.6
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "cluster": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 2,
+   "lands": {},
+   "scan_minutes": [
+    3,
+    13.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "coop": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    2.2
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "deploymentproxy": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.7
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "doppelganger": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 2,
+   "lands": {},
+   "scan_minutes": [
+    0.9,
+    2.2
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "eventbus": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    3.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "fleet-dev": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    8.4
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "fleet-seatrials": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "fleetbox": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    3.4
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "gateway": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    1.9
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "launcher": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "llmproxy": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.8
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "mailbox": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "messaging": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    2
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "oauth": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    3.7
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "onscreen": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    3.9
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "opa": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    1.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "operator": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    3.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "people": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    6.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "pigeon": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    1.7
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "redo": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 2,
+   "lands": {},
+   "scan_minutes": [
+    2.7,
+    6
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "roadmap": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    44.8
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "skipper": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    5.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "stratum": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    2.5
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "tacplus": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 2,
+   "lands": {},
+   "scan_minutes": [
+    5,
+    5.3
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "tenantecho": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    2.1
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  },
+  "website": {
+   "deferred_lands": 0,
+   "holds": {},
+   "jobs": 1,
+   "lands": {},
+   "scan_minutes": [
+    1.4
+   ],
+   "slots": null,
+   "waits": {
+    "by_issue": {},
+    "by_reason": {},
+    "hours": 0
+   }
+  }
+ },
+ "managers": {},
+ "models": {
+  "claude-fable-5-1": {
+   "refused": 0,
+   "runs": 1,
+   "tokens": {
+    "cache_read": 5480929,
+    "cache_write": 397500,
+    "input": 770,
+    "output": 92325,
+    "total": 5971524
+   }
+  },
+  "claude-opus-5-5": {
+   "refused": 0,
+   "runs": 34,
+   "tokens": {
+    "cache_read": 16452666,
+    "cache_write": 1187826,
+    "input": 809,
+    "output": 205342,
+    "total": 17846643
+   }
+  }
+ },
+ "night": "2026-12-02",
+ "nightly": {
+  "no_report": [
+   {
+    "repo": "admiral",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18543354948",
+    "why": "security-admiral failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "blobstore",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18546241292",
+    "why": "security-blobstore failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "chaos",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18544825738",
+    "why": "security-chaos failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "cloud",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18547778566",
+    "why": "security-cloud failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "cluster",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18549855525",
+    "why": "security-cluster failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "coop",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18518130346",
+    "why": "security-coop failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "deploymentproxy",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18550868171",
+    "why": "security-deploymentproxy failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "doppelganger",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18551679402",
+    "why": "security-doppelganger failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "eventbus",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18523087106",
+    "why": "security-eventbus failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "fleet-dev",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18528699219",
+    "why": "security-fleet-dev failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "fleet-seatrials",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18552487564",
+    "why": "security-fleet-seatrials failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "fleetbox",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18519517743",
+    "why": "security-fleetbox failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "gateway",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18530873064",
+    "why": "security-gateway failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "kernel",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18525124327",
+    "why": "security-kernel failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "launcher",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18521157917",
+    "why": "security-launcher failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "llmproxy",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18526719472",
+    "why": "security-llmproxy failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "looper",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18554523287",
+    "why": "security-looper failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "mailbox",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18533158924",
+    "why": "security-mailbox failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "messaging",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18535233227",
+    "why": "security-messaging failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "oauth",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555169133",
+    "why": "security-oauth failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "onscreen",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18527380454",
+    "why": "its nightly never ran (nightly-onscreen waiting_for_resource)"
+   },
+   {
+    "repo": "opa",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18555923419",
+    "why": "security-opa failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "operator",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18556698116",
+    "why": "security-operator failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "people",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18557622451",
+    "why": "security-people failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "pigeon",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18537159328",
+    "why": "security-pigeon failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "redo",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18538989480",
+    "why": "security-redo failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "registry",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18540528861",
+    "why": "security-registry failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "skipper",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18541907743",
+    "why": "security-skipper failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "stratum",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18558850627",
+    "why": "security-stratum failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "tacplus",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18561760122",
+    "why": "security-tacplus failed runner_system_failure, 3 attempts"
+   },
+   {
+    "repo": "tenantecho",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18562301836",
+    "why": "security-tenantecho created when read"
+   },
+   {
+    "repo": "website",
+    "url": "https://gitlab.com/tacplus-dev/build/-/jobs/18513080790",
+    "why": "its nightly never ran (nightly-website waiting_for_resource)"
+   }
+  ],
+  "planned": 32,
+  "published": []
+ },
+ "projects": {
+  "tacplus-dev/build": {
+   "failures": {
+    "gate_failure": 45,
+    "other:data_integrity_failure": 1,
+    "other:runner_configuration_error": 3,
+    "other:runner_external_dependency_failure": 4,
+    "runner_system_failure": 166,
+    "script_failure": 24
+   },
+   "jobs": 742,
+   "prepare_s": {
+    "max": 6,
+    "n": 740,
+    "p50": 1,
+    "p90": 1
+   },
+   "queue_s": {
+    "max": 172,
+    "n": 742,
+    "p50": 2,
+    "p90": 3
+   },
+   "run_s": {
+    "max": 6416,
+    "n": 742,
+    "p50": 166,
+    "p90": 909
+   },
+   "status": {
+    "failed": 243,
+    "success": 499
+   },
+   "waited_s": {
+    "max": 59943,
+    "n": 742,
+    "p50": 3,
+    "p90": 2902
+   }
+  },
+  "tacplus-dev/cluster": {
+   "failures": {},
+   "jobs": 0,
+   "prepare_s": null,
+   "queue_s": null,
+   "run_s": null,
+   "status": {},
+   "waited_s": null
+  },
+  "tacplus-dev/looper": {
+   "failures": {
+    "runner_system_failure": 2
+   },
+   "jobs": 111,
+   "prepare_s": {
+    "max": 1,
+    "n": 111,
+    "p50": 1,
+    "p90": 1
+   },
+   "queue_s": {
+    "max": 380,
+    "n": 111,
+    "p50": 2,
+    "p90": 274
+   },
+   "run_s": {
+    "max": 3802,
+    "n": 111,
+    "p50": 133,
+    "p90": 3564
+   },
+   "status": {
+    "failed": 2,
+    "success": 109
+   },
+   "waited_s": {
+    "max": 382,
+    "n": 111,
+    "p50": 6,
+    "p90": 276
+   }
+  }
+ },
+ "requests": {
+  "control": {
+   "cpu": {
+    "requested": 50,
+    "used": {
+     "max": 177,
+     "n": 42,
+     "p50": 116,
+     "p90": 155
+    }
+   },
+   "memory": {
+    "requested": 256,
+    "used": {
+     "max": 350,
+     "n": 42,
+     "p50": 204,
+     "p90": 271
+    }
+   },
+   "pods": 42
+  },
+  "scan": {
+   "cpu": {
+    "requested": 150,
+    "used": {
+     "max": 1061,
+     "n": 33,
+     "p50": 122,
+     "p90": 190
+    }
+   },
+   "memory": {
+    "requested": 512,
+    "used": {
+     "max": 3444,
+     "n": 33,
+     "p50": 1542,
+     "p90": 2503
+    }
+   },
+   "pods": 33
+  }
+ },
+ "runner_pools": {
+  "tacplus-dev build-light (tacplus-dev/cloud: the cluster, normal pool; tacplus-dev/build's pending, plan and report jobs alone)": {
+   "boot_to_ready_s": {
+    "max": 2,
+    "n": 139,
+    "p50": 1,
+    "p90": 1
+   },
+   "disk_pct": null,
+   "executor": "kubernetes",
+   "failed_before_ready": 0,
+   "jobs": 139,
+   "pods_pending": 0,
+   "pool_full": 0,
+   "vms": 139
+  },
+  "tacplus-dev in-cluster build runner (cluster dev, namespace ci; tacplus-dev/cluster#6)": {
+   "boot_to_ready_s": {
+    "max": 6,
+    "n": 428,
+    "p50": 1,
+    "p90": 1
+   },
+   "disk_pct": null,
+   "executor": "kubernetes",
+   "failed_before_ready": 2,
+   "jobs": 430,
+   "pods_pending": 0,
+   "pool_full": 0,
+   "vms": 349
+  },
+  "tacplus-dev in-cluster control runner (cluster dev, namespace ci; tacplus-dev/cluster#6)": {
+   "boot_to_ready_s": {
+    "max": 1,
+    "n": 69,
+    "p50": 1,
+    "p90": 1
+   },
+   "disk_pct": {
+    "jobs": 33,
+    "max": 85,
+    "p50": 28
+   },
+   "executor": "kubernetes",
+   "failed_before_ready": 0,
+   "jobs": 69,
+   "pods_pending": 0,
+   "pool_full": 0,
+   "vms": 69
+  },
+  "tacplus-dev kick (tacplus-dev/cloud: the cluster, normal pool; the looper's kicker and plan alone)": {
+   "boot_to_ready_s": {
+    "max": 1,
+    "n": 42,
+    "p50": 1,
+    "p90": 1
+   },
+   "disk_pct": null,
+   "executor": "kubernetes",
+   "failed_before_ready": 0,
+   "jobs": 42,
+   "pods_pending": 0,
+   "pool_full": 0,
+   "vms": 42
+  },
+  "tacplus-dev nightly (tacplus-dev/cloud: the cluster, spot pool; the nightly fan-out's jobs alone, above report builds, below a land's)": {
+   "boot_to_ready_s": {
+    "max": 2,
+    "n": 173,
+    "p50": 1,
+    "p90": 1
+   },
+   "disk_pct": null,
+   "executor": "kubernetes",
+   "failed_before_ready": 0,
+   "jobs": 173,
+   "pods_pending": 0,
+   "pool_full": 0,
+   "vms": 91
+  }
+ },
+ "sources": {
+  "github-actions": "ok",
+  "github-backports": "ok",
+  "github-blockers": "ok",
+  "github-check": "partial: roadmap (gh exit 1: gh: No commit found for SHA: main-green (HTTP 422))",
+  "gitlab:tacplus-dev/build": "ok",
+  "gitlab:tacplus-dev/cluster": "ok",
+  "gitlab:tacplus-dev/looper": "ok",
+  "image": "ok"
+ },
+ "thresholds": {
+  "backlog": 3,
+  "backport_days": 2.0,
+  "blockers_hours": 1.0,
+  "build_ratio": 1.1,
+  "check_lag_minutes": 30,
+  "control_queue_s": 600,
+  "count": 3,
+  "disk_pct": 85,
+  "high_share_pct": 25.0,
+  "hold_hours": 1.0,
+  "image_hours": 2.0,
+  "land_minutes": 60,
+  "line_days": 2.0,
+  "merge_minutes": 120,
+  "pr_blocker_days": 1.0,
+  "prepare_p90_s": 300,
+  "queue_p90_s": 900,
+  "request_margin": 0.1,
+  "request_ratio": 5.0,
+  "scan_minutes": 60,
+  "top_blockers": 10,
+  "vm_wait_hours": 1.0,
+  "vm_wait_s": 300,
+  "wait_hours": 1.0
+ },
+ "window": {
+  "from": "2026-12-01T09:42:00Z",
+  "until": "2026-12-02T09:42:00Z"
+ }
+}
