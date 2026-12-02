@@ -86,6 +86,7 @@ In priority order.
   approved by Jody 2026-11-02, roadmap#1). Agent, at Jody's request.
 - issue-flow decision: a dated note that a looper follow-up inherits its parent's approval (#5; tacplus-dev/looper#264). Hub, on its recommendation with Jody's standing agreement (tp-act-on-recommendations), 2026-11-26.
 - Project looper: one long-lived parent for the whole org, sole committer, driven by a goal file ([tacplus-dev/looper#373](https://github.com/tacplus-dev/looper/issues/373)). Jody, 2026-12-02 (decisions/project-looper-2026-12-02.md).
+- Project VM for tac.plus: one always-on standard machine with a persistent disk, the hub and the project looper on it ([tacplus-dev/cloud#157](https://github.com/tacplus-dev/cloud/issues/157)). Jody, 2026-12-02 (decisions/project-looper-2026-12-02.md).
 
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
