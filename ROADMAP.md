@@ -102,6 +102,14 @@ In priority order.
   tacplus-dev/tacplus#1222); SeaBeam's services ported (tacplus-dev/eventbus#3, tacplus-dev/oauth#6,
   tacplus-dev/stratum#5). Everything else approved is built behind these, not ahead of them.
 
+- **Kernel may declare a member port with its own certificate** (Jody 2026-12-02: "We can allow kernel to do that"):
+  kernel, and only kernel (it is the certificate authority, so it has no `auto_tls`), may declare
+  `(spec.member_port)` and supply its own server certificate. Server TLS and the member token checks are unchanged;
+  the gate still refuses every other service without `auto_tls`. Kernel does not construct the class outside the
+  gate. For the in-process byte session, tacplus-dev/tacplus#1222 (child of tacplus-dev/kernel#42).
+- **Kernel is being rewritten in Rust and Hazelcast is going away** (Jody 2026-12-02; tacplus-dev/kernel#90). Work
+  that only tidies the Java kernel's Hazelcast (tacplus-dev/kernel#47) is not ahead of anything.
+
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
 - **One agent across tenants, the platform side** (Jody, 2026-11-03, after tacplus.dev is up): an agent principal bound to a user's XID that holds one session per tenant; implicit deliveries in messaging to the sender's and human recipients' agents, tagged with the tenant; mailbox reads gated by the user's tenant session; an XID-owned personal scratch pad in the people tenant's Stratum and per-tenant pads in each tenant's Stratum. Generic tacplus pieces under the producer/consumer split; Scotty's behaviour stays SeaBeam's. Needs a design issue and approval.
