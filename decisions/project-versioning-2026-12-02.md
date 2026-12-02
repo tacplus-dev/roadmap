@@ -20,6 +20,9 @@ internal vs external versioning. We don't expose internal."
 5. **The first external release is 3.0**, and every repository takes it. Jody, 2026-12-02: "So we can start with
    3.0". (tacplus already has v2.0 through v2.8, other repositories 0.x; 3.0 collides with none.)
 
+6. **The major stays 3 for a long time.** Jody, 2026-12-02: "we will likely stay on 3 for a long time." Releases
+   move the minor (3.0, 3.1, 3.2 …). A new major is rare and Jody's call.
+
 ## What stops
 
 - Per-repository release lines, floors, relocks ("pinned images behind their lines") and backports as work items.
