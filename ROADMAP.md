@@ -10,3 +10,9 @@
   builder (tacplus-dev/tacplus#195, #1038); kernel's Raft traffic on the member port (tacplus-dev/kernel#42, #47,
   tacplus-dev/tacplus#1222); downstream services ported (tacplus-dev/eventbus#3, tacplus-dev/oauth#6,
   tacplus-dev/stratum#5). Everything else approved is built behind these, not ahead of them.
+
+- **Kernel may declare a member port with its own certificate** (Jody 2026-12-02: "We can allow kernel to do that"):
+  kernel, and only kernel (it is the certificate authority, so it has no `auto_tls`), may declare
+  `(spec.member_port)` and supply its own server certificate. Server TLS and the member token checks are unchanged;
+  the gate still refuses every other service without `auto_tls`. Kernel does not construct the class outside the
+  gate. For the in-process byte session, tacplus-dev/tacplus#1222 (child of tacplus-dev/kernel#42).
