@@ -73,5 +73,15 @@ merger, the rolling checks, the image builds) broke repeatedly, and a third of a
 
 - The VM's size, and how soon the cut-over can honestly happen (the hub is reading the looper's code for it).
 - Whether Remote Control starts unattended as needed (being checked against the documentation).
-- The hub's GitHub identity on the VM.
+- The hub's own GitHub identity on the VM.
 - When the gate on main returns, and in what form.
+
+## Decided since
+
+- **The identity that pushes to main (Jody, 2026-12-02): "Yes. Reuse for now. We have no time for days."** The project
+  looper pushes as `tacplus-merger`, which already bypasses every main's ruleset; a dedicated identity replaces it
+  when the gate returns. The code's rule that no machine running model code holds a key that can write main is
+  lifted for the project machine, deliberately (tacplus-dev/looper#373, tacplus-dev/cloud#157).
+- **Size:** one `c4a-standard-16`, standard, with a 300 GB data disk, inside the ci project's quota by replacing the
+  two looper VMs and the check machines (no quota increase).
+- **Remote Control** already works in Jody's other projects; the start-up is copied from there.
