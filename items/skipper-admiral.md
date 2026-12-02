@@ -29,3 +29,5 @@
 
 ## GetConfig (2026-11-02, decided)
 - Admiral → operator `GetConfig` (deployment, redacted). Skipper → tenant `GetConfig` (its own tenant, redacted). Admiral → Skipper → its tenant's redacted config; the Admiral never calls a tenant directly. See `decisions/skipper-and-admiral-2026-11-01.md`, addendum 2026-11-02.
+
+- See also `items/version-exchange-on-connect.md`: Admiral flags a cluster running mixed MAJOR.MINORs (Jody, 2026-12-02).
