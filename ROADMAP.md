@@ -92,8 +92,15 @@ In priority order.
   output-schema field on its completion request (tacplus-dev/llmproxy#2), budget lanes out of llmproxy
   (tacplus-dev/llmproxy#1); the per-tenant accounting store (tacplus-dev/stratum#24); event trace as Jody described it
   on 2026-11-01, with the fleet CLI (tacplus-dev/tacplus#265).
-- **Not for the first release (3.0), Jody 2026-12-02:** multi-cluster, that is generated S2S clients to another
-  cluster or deployment (tacplus-dev/tacplus#204).
+- **Multi-cluster, as soon as possible but never blocking 3.0** (Jody 2026-12-02: "We will support multi cluster ASAP. I
+  just don't want it to block getting us to the first release."): generated S2S clients to another cluster or
+  deployment (tacplus-dev/tacplus#204, approved). redo's second-site copy follows it; redo's local durability is 3.0's.
+- **What 3.0 needs first** (the hub's split, Jody may change it): seatrials passing end to end; sign-in and identity
+  (tacplus-dev/kernel#26, #2, tacplus-dev/oauth#15, tacplus-dev/gateway#19); the uni-config and configs in kernel
+  state (tacplus-dev/operator#17, tacplus-dev/kernel#35, #70, #71); redo, local (tacplus-dev/redo#1); the fleet
+  builder (tacplus-dev/tacplus#195, #1038); kernel's Raft traffic on the member port (tacplus-dev/kernel#42, #47,
+  tacplus-dev/tacplus#1222); SeaBeam's services ported (tacplus-dev/eventbus#3, tacplus-dev/oauth#6,
+  tacplus-dev/stratum#5). Everything else approved is built behind these, not ahead of them.
 
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
