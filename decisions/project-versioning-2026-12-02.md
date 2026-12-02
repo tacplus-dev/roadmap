@@ -17,10 +17,8 @@ internal vs external versioning. We don't expose internal."
 4. **Not strict about visibility.** Jody: "Not strict. Someone can run an engineering release but [that's] their
    problem." Internal builds stay where they are (public images by commit). They are engineering builds: unsupported,
    no compatibility promise. Nothing is made private for this.
-5. **The first number is not precious.** Jody: "We should just pick up at whatever [makes sense]. It can start with
-   2.0 for example." The hub's pick, to avoid colliding with tags that already exist (tacplus has v2.0 through v2.8,
-   other repositories 0.x): **the first external release is 3.0**, and every repository takes it. Jody may change the
-   number when he declares the release.
+5. **The first external release is 3.0**, and every repository takes it. Jody, 2026-12-02: "So we can start with
+   3.0". (tacplus already has v2.0 through v2.8, other repositories 0.x; 3.0 collides with none.)
 
 ## What stops
 
