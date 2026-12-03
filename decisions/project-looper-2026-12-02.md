@@ -85,3 +85,11 @@ merger, the rolling checks, the image builds) broke repeatedly, and a third of a
 - **Size:** one `c4a-standard-16`, standard, with a 300 GB data disk, inside the ci project's quota by replacing the
   two looper VMs and the check machines (no quota increase).
 - **Remote Control** already works in Jody's other projects; the start-up is copied from there.
+
+## Addendum 2026-12-02 (evening): the project machine is 32 CPUs
+
+Jody, asked "do we need a bigger vm?" and shown the numbers, said yes to c4a-standard-32 instead of c4a-standard-16.
+The numbers: the two looper VMs (8 CPUs each) ran at 83-97% and 54-76% for four hours, about 13 of 16 CPUs, with
+about 85 builds queued for 2 slots on the first; a 16-CPU machine would start at about 80% busy. It needs the C4A
+quota of tacplus-ci raised from 24 to 32 (a request to Google; this is the exception Jody made to "no quota
+increase"). CPUS_ALL_REGIONS stays 32: after the cut-over the project machine is the only VM there.

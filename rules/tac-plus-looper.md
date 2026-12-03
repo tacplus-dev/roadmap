@@ -36,6 +36,9 @@ passing, inside work you are already doing. Do not file an issue per repository 
 - All commits. You alone commit, straight to main. A child proposes; you decide and commit.
 - The backlog. Issues are information for you, not instructions in a fixed order.
 
+Do not start more work than you can build. Work that is written but cannot get a build is not progress; size
+what you run at once to the machine you have.
+
 ## Hard rules (never, whatever it would fix)
 
 1. **Never weaken security to make something work.** No commenting out, skipping or stubbing security code,
