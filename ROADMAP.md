@@ -114,6 +114,12 @@ In priority order.
 - **Kernel is being rewritten in Rust and Hazelcast is going away** (Jody 2026-12-02; tacplus-dev/kernel#90). Work
   that only tidies the Java kernel's Hazelcast (tacplus-dev/kernel#47) is not ahead of anything.
 
+- **Security blocks the release, not the change** (Jody 2026-12-02; `decisions/security-at-the-release-2026-12-02.md`):
+  the gates' security job reports and does not fail (a real secret still fails), one project security list, a daily
+  patch batch, a release check (tacplus-dev/looper#382, approved by Jody in the huddle).
+- **Redact across packages** (tacplus-dev/tacplus#929): finishes the approved Redact feature (tacplus-dev/tacplus#274);
+  tacplus-dev/kernel#71 waits on it.
+
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
 - **One agent across tenants, the platform side** (Jody, 2026-11-03, after tacplus.dev is up): an agent principal bound to a user's XID that holds one session per tenant; implicit deliveries in messaging to the sender's and human recipients' agents, tagged with the tenant; mailbox reads gated by the user's tenant session; an XID-owned personal scratch pad in the people tenant's Stratum and per-tenant pads in each tenant's Stratum. Generic tacplus pieces under the producer/consumer split; Scotty's behaviour stays SeaBeam's. Needs a design issue and approval.
