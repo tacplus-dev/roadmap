@@ -124,6 +124,11 @@ In priority order.
   quota of tacplus-ci goes 24 → 32 by a quota preference in the ci stack, then the machine is sized c4a-standard-32
   (tacplus-dev/cloud, the issue "request the C4A CPU quota 24 → 32 from the pipeline").
 
+- **Review by a different vendor's model** (Jody 2026-12-02: "We will need to add codex because we are going to want to
+  get code review from a different vendor model. I have had much success using this pattern in other matters."): Codex
+  as a second engine in the looper, first for reviewing each change before the project looper commits it (tacplus-dev/looper#385).
+  After the cut-over; it does not hold it.
+
 ## Later
 - **Native-messaging C2D transport** (Jody, 2026-11-03, after tacplus.dev is up): browser extensions reach a local daemon over native messaging (stdio framing, Chrome's 1 MB limit) as another C2D transport, generated for every C2D language. Host manifests and their per-OS install locations are fleet artifacts generated from the types, with an allowlist of extension IDs. First consumer: SeaBeam's Scotty browser extension. Needs a design issue, approval and a line in Next.
 - **One agent across tenants, the platform side** (Jody, 2026-11-03, after tacplus.dev is up): an agent principal bound to a user's XID that holds one session per tenant; implicit deliveries in messaging to the sender's and human recipients' agents, tagged with the tenant; mailbox reads gated by the user's tenant session; an XID-owned personal scratch pad in the people tenant's Stratum and per-tenant pads in each tenant's Stratum. Generic tacplus pieces under the producer/consumer split; Scotty's behaviour stays SeaBeam's. Needs a design issue and approval.
