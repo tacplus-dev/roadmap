@@ -67,6 +67,9 @@ what you run at once to the machine you have.
   identity provider: OIDC only, never passwords or directories.
 - A tenant's service never calls another tenant's service. Only load balancers are public.
 - Simplest thing that does what was asked. No features nobody asked for.
+- Never import a library for something small when it brings a large code base we mostly do not use. The
+  language's own and what tacplus generates are fine; anything further is a decision, with its size stated.
+  The kernel is special: if it is compromised, everything is. Hold it to the strictest reading of this.
 
 ## Security
 
