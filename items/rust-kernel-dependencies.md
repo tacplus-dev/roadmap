@@ -33,3 +33,22 @@ minimal external library support."
 - Keeping it honest: a list of dependencies with the reason for each; only the features used switched on; versions
   pinned; a count of the crates in the build, reported, so growth is seen.
 - First step when the work resumes: list what kernel#92's first slice already depends on, and what each is used for.
+
+## Decided 2026-12-04: Rust stays; one external crypto library, chosen carefully and watched closely
+
+Rust's standard library has no cryptography, so "the language's own crypto" does not exist for Rust; Go's does.
+Jody: "No I don't want to use go. We will use an external library then. We should just carefully chose and watch
+closely." And: the kernel "is also very special. If it is compromised everything is compromised."
+
+So, for the kernel (and by the same rule every Rust service):
+- **One** external cryptography library, not two (measured 2026-12-04: tacplus-dev/gateway builds 347 packages from
+  35 direct dependencies and carries two crypto libraries at once).
+- **Chosen carefully**: who maintains it, its audits and certification, how much code it is and in what language,
+  whether it carries the standard post-quantum algorithms (`items/post-quantum.md`). The choice is written down with
+  its reasons. Not chosen yet.
+- **Watched closely**: pinned to an exact version, its advisories and releases followed, an upgrade a reviewed
+  change of its own, and used only behind one narrow interface of ours, so replacing it is one place.
+
+Still open, for the design: the inventory of a Rust service's packages (what each is for, how much code); whether
+kernel members talk to each other over a small protocol of our own; whether tacplus should generate a minimal gRPC
+server for Rust services.
