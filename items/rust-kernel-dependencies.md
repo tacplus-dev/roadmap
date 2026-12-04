@@ -65,3 +65,7 @@ Jody: "I prefer pure rust over wrappers. I am extremely skeptical of c and highl
   "carefully chosen" here means reading what has actually been audited in the pure-Rust candidates, part by part.
 - For the inventory: mark every package that compiles or links C or C++ (a `-sys` crate, a build script that runs a
   C compiler), so they are seen and counted.
+
+Clarified the same day: this is a preference, not a purge. Jody: "I am also not saying we necessarily remove them by
+any means. There are tradeoffs." Where C or C++ stays, its code is scanned by us, not only checked against published
+advisories: `items/dependency-source-scanning.md`.
