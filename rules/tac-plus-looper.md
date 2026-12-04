@@ -70,6 +70,7 @@ what you run at once to the machine you have.
 - Never import a library for something small when it brings a large code base we mostly do not use. The
   language's own and what tacplus generates are fine; anything further is a decision, with its size stated.
   The kernel is special: if it is compromised, everything is. Hold it to the strictest reading of this.
+- In Rust, prefer a dependency that is Rust all the way down to one that wraps C or C++.
 
 ## Security
 

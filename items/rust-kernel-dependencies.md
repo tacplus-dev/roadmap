@@ -52,3 +52,16 @@ So, for the kernel (and by the same rule every Rust service):
 Still open, for the design: the inventory of a Rust service's packages (what each is for, how much code); whether
 kernel members talk to each other over a small protocol of our own; whether tacplus should generate a minimal gRPC
 server for Rust services.
+
+## Pure Rust over wrappers (Jody, 2026-12-04)
+
+Jody: "I prefer pure rust over wrappers. I am extremely skeptical of c and highly skeptical of c++."
+
+- A dependency that is Rust all the way down is preferred to one that wraps a C or C++ library. That goes for the
+  crypto library first, and for everything else in a Rust service's build.
+- What it costs, to weigh when choosing the crypto library (the hub's note, not verified): the best-audited and
+  certified implementations today are the C ones behind wrappers; pure-Rust cryptography is younger, its audits
+  cover some parts and not others, and timing-safe code is harder to guarantee without hand-written assembly. So
+  "carefully chosen" here means reading what has actually been audited in the pure-Rust candidates, part by part.
+- For the inventory: mark every package that compiles or links C or C++ (a `-sys` crate, a build script that runs a
+  C compiler), so they are seen and counted.
