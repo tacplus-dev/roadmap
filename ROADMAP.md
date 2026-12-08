@@ -5,7 +5,7 @@
   deployment (tacplus-dev/tacplus#204, approved). redo's second-site copy follows it; redo's local durability is 3.0's.
 
 - **What 3.0 needs first** (the hub's split, Jody may change it): seatrials passing end to end; sign-in and identity
-  (tacplus-dev/kernel#26, #2, tacplus-dev/oauth#15, tacplus-dev/gateway#19); the uni-config and configs in kernel
+  (tacplus-dev/kernel#26, #2, tacplus-dev/oauth#15, tacplus-dev/oauth#66: a company's own IdP named by a DNS TXT record, tacplus-dev/gateway#19); the uni-config and configs in kernel
   state (tacplus-dev/operator#17, tacplus-dev/kernel#35, #70, #71); redo, local (tacplus-dev/redo#1); the fleet
   builder (tacplus-dev/tacplus#195, #1038); kernel's Raft traffic on the member port (tacplus-dev/kernel#42, #47,
   tacplus-dev/tacplus#1222); downstream services ported (tacplus-dev/eventbus#3, tacplus-dev/oauth#6,
