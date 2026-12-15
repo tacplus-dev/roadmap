@@ -13,3 +13,4 @@
 - [Run a fleet locally in one container](https://github.com/tacplus-dev/roadmap/issues/8) with a process for each service.
 - [Develop the Rust kernel](https://github.com/tacplus-dev/kernel/issues/90) in parallel. Switch when it satisfies the same contracts.
 - [Support cross-cluster routing](https://github.com/tacplus-dev/tacplus/issues/204) without delaying 3.0.
+- [Support downstream signup approval with generated reverse RPCs](decisions/reverse-rpc-signup-2026-12-15.md) after 3.0.
